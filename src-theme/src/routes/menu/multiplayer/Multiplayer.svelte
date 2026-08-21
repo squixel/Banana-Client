@@ -257,6 +257,7 @@
         <IconTextButton icon="icon-plus-circle.svg" title="Add" on:click={() => addServerModalVisible = true}/>
         <IconTextButton icon="icon-plane.svg" title="Direct" on:click={() => directConnectModalVisible = true}/>
         <IconTextButton icon="icon-refresh.svg" title="Refresh" on:click={refreshServers}/>
+        <IconTextButton icon="icon-user.svg" title="Alts" on:click={() => openScreen("altmanager")}/>
     </ButtonContainer>
 
     <ButtonContainer>
