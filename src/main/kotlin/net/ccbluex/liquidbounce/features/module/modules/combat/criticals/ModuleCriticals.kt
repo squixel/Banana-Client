@@ -18,7 +18,6 @@
  */
 package net.ccbluex.liquidbounce.features.module.modules.combat.criticals
 
-import net.ccbluex.liquidbounce.config.types.group.NoneMode
 import net.ccbluex.liquidbounce.config.types.group.ToggleableValueGroup
 import net.ccbluex.liquidbounce.config.types.list.Tagged
 import net.ccbluex.liquidbounce.event.events.AttackEntityEvent
@@ -26,13 +25,8 @@ import net.ccbluex.liquidbounce.event.events.SprintEvent
 import net.ccbluex.liquidbounce.event.handler
 import net.ccbluex.liquidbounce.features.module.ClientModule
 import net.ccbluex.liquidbounce.features.module.ModuleCategories
-import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsBlink
+import net.ccbluex.liquidbounce.config.types.group.Mode
 import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsJump
-import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsNoGround
-import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsPacket
-import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsTimer
-import net.ccbluex.liquidbounce.features.module.modules.movement.fly.ModuleFly
-import net.ccbluex.liquidbounce.features.module.modules.movement.liquidwalk.ModuleLiquidWalk
 import net.ccbluex.liquidbounce.utils.block.collideBlockIntersects
 import net.ccbluex.liquidbounce.utils.clicking.Clicker
 import net.ccbluex.liquidbounce.utils.network.sendStopSprinting
@@ -51,17 +45,10 @@ import net.minecraft.world.level.block.WebBlock
  *
  * Automatically crits every time you attack someone.
  */
-object ModuleCriticals : ClientModule("Criticals", ModuleCategories.COMBAT) {
+object ModuleCriticals : ClientModule("Auto Crit", ModuleCategories.COMBAT) {
 
-    val modes = choices("Mode", 1) {
-        arrayOf(
-            NoneMode(it),
-            CriticalsPacket,
-            CriticalsNoGround,
-            CriticalsJump,
-            CriticalsBlink,
-            CriticalsTimer
-        )
+    val modes = choices("Mode", 0) {
+        arrayOf<Mode>(CriticalsJump)
     }.apply(::tagBy)
 
     object WhenSprinting : ToggleableValueGroup(ModuleCriticals, "WhenSprinting", false) {
@@ -188,18 +175,13 @@ object ModuleCriticals : ClientModule("Criticals", ModuleCategories.COMBAT) {
 
     }
 
-    fun shouldWaitForCrit(target: Entity, ignoreState: Boolean = false) = when {
-        CriticalsBlink.running && CriticalsBlink.isInState -> false
-        else -> CriticalsJump.shouldWaitForCrit(target, ignoreState)
-    }
+    fun shouldWaitForCrit(target: Entity, ignoreState: Boolean = false) =
+        CriticalsJump.shouldWaitForCrit(target, ignoreState)
 
     private val blockingEffects = arrayOf(LEVITATION, BLINDNESS, SLOW_FALLING)
 
     fun allowsCriticalHit(ignoreOnGround: Boolean = false): Boolean {
         val blockingConditions = booleanArrayOf(
-            // Modules
-            ModuleFly.running,
-            ModuleLiquidWalk.running && ModuleLiquidWalk.standingOnWater(),
             player.isInLiquid, player.isPassenger,
             // Cobwebs
             player.box.collideBlockIntersects(checkCollisionShape = false) { it is WebBlock },
