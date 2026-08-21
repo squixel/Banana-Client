@@ -26,10 +26,8 @@ import net.ccbluex.liquidbounce.event.EventManager;
 import net.ccbluex.liquidbounce.event.events.PlayerSafeWalkEvent;
 import net.ccbluex.liquidbounce.features.command.commands.ingame.fakeplayer.FakePlayer;
 import net.ccbluex.liquidbounce.features.module.modules.combat.ModuleAutoWeapon;
-import net.ccbluex.liquidbounce.features.module.modules.combat.ModuleKeepSprint;
 import net.ccbluex.liquidbounce.features.module.modules.combat.criticals.modes.CriticalsNoGround;
 import net.ccbluex.liquidbounce.features.module.modules.exploit.ModuleAntiReducedDebugInfo;
-import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoClip;
 import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleSprint;
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleReach;
 import net.ccbluex.liquidbounce.features.module.modules.player.nofall.modes.NoFallNoGround;
@@ -113,10 +111,6 @@ public abstract class MixinPlayer extends MixinLivingEntity {
             ordinal = 1,
             shift = At.Shift.BEFORE))
     private void hookNoClip(CallbackInfo ci) {
-        var clip = ModuleNoClip.INSTANCE;
-        if (!this.noPhysics && clip.getRunning() && !clip.paused()) {
-            this.noPhysics = true;
-        }
     }
 
     @ModifyExpressionValue(method = "getDestroySpeed", at = @At(value = "INVOKE",
@@ -162,11 +156,6 @@ public abstract class MixinPlayer extends MixinLivingEntity {
 
     @ModifyArgs(method = "causeExtraKnockback", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/phys/Vec3;multiply(DDD)Lnet/minecraft/world/phys/Vec3;"))
     private void hookSlowVelocity(Args args) {
-        if (liquid_bounce$isClientPlayer() && ModuleKeepSprint.INSTANCE.getRunning()) {
-            double motion = ModuleKeepSprint.INSTANCE.getMotion();
-            args.set(0, motion); // x
-            args.set(2, motion); // z
-        }
     }
 
     /**
@@ -174,20 +163,11 @@ public abstract class MixinPlayer extends MixinLivingEntity {
      */
     @WrapWithCondition(method = "causeExtraKnockback", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;setSprinting(Z)V", ordinal = 0))
     private boolean hookSlowVelocity(Player instance, boolean b) {
-        if (liquid_bounce$isClientPlayer()) {
-            ModuleKeepSprint.INSTANCE.setSprinting(b);
-            return !ModuleKeepSprint.INSTANCE.getRunning() || b;
-        }
-
         return true;
     }
 
     @ModifyExpressionValue(method = "attack", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;isSprinting()Z"))
     private boolean hookSlowVelocity(boolean original) {
-        if (liquid_bounce$isClientPlayer() && ModuleKeepSprint.INSTANCE.getRunning()) {
-            return ModuleKeepSprint.INSTANCE.getSprinting();
-        }
-
         return original;
     }
 

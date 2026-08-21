@@ -23,8 +23,6 @@ import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.ccbluex.liquidbounce.event.EventManager;
 import net.ccbluex.liquidbounce.event.events.WorldEntityRemoveEvent;
-import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoPush;
-import net.ccbluex.liquidbounce.features.module.modules.movement.NoPushBy;
 import net.ccbluex.liquidbounce.features.module.modules.render.DoRender;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleAntiBlind;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleTrueSight;
@@ -89,9 +87,5 @@ public abstract class MixinClientLevel {
 
     @Inject(method = "getPushableEntities", at = @At("HEAD"), cancellable = true)
     private void hookGetPushableEntities(Entity pusher, AABB boundingBox, CallbackInfoReturnable<List<Entity>> cir) {
-        if (!ModuleNoPush.canPush(NoPushBy.ENTITIES)) {
-            cir.setReturnValue(List.of());
-            cir.cancel();
-        }
     }
 }

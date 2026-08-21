@@ -21,8 +21,6 @@ package net.ccbluex.liquidbounce.injection.mixins.minecraft.entity.projectile;
 
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.sugar.Local;
-import net.ccbluex.liquidbounce.features.module.modules.combat.ModuleHitbox;
-import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import org.jspecify.annotations.NullMarked;
@@ -38,9 +36,6 @@ public abstract class MixinProjectileUtil {
         at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/component/AttackRange;hitboxMargin()F")
     )
     private static float applyHitboxMargin(float original, @Local(argsOnly = true, name = "attacker") Entity entity) {
-        if (entity == Minecraft.getInstance().player && ModuleHitbox.INSTANCE.getRunning() && ModuleHitbox.INSTANCE.getApplyToComponent()) {
-            return ModuleHitbox.INSTANCE.getSize() + original;
-        }
         return original;
     }
 

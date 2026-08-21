@@ -26,7 +26,7 @@ import net.ccbluex.liquidbounce.event.events.EntityHealthUpdateEvent;
 import net.ccbluex.liquidbounce.event.events.PlayerAfterJumpEvent;
 import net.ccbluex.liquidbounce.event.events.PlayerJumpEvent;
 import net.ccbluex.liquidbounce.features.module.modules.combat.elytratarget.ModuleElytraTarget;
-import net.ccbluex.liquidbounce.features.module.modules.movement.*;
+import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoJumpDelay;
 import net.ccbluex.liquidbounce.features.module.modules.render.DoRender;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleAnimations;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleAntiBlind;
@@ -42,8 +42,6 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffect;
@@ -133,10 +131,6 @@ public abstract class MixinLivingEntity extends MixinEntity {
         // If we get anything other than levitation, the injection went wrong
         assert original.getEffect() == MobEffects.LEVITATION;
 
-        if (ModuleAntiLevitation.INSTANCE.getRunning()) {
-            return null;
-        }
-
         return original;
     }
 
@@ -154,10 +148,6 @@ public abstract class MixinLivingEntity extends MixinEntity {
             allow = 1
     )
     public boolean hookTravelStatusEffect(boolean original) {
-        if (ModuleAntiLevitation.INSTANCE.getRunning()) {
-            return false;
-        }
-
         return original;
     }
 
@@ -232,8 +222,7 @@ public abstract class MixinLivingEntity extends MixinEntity {
 
     @Inject(method = "aiStep", at = @At("HEAD"))
     private void hookTickMovement(CallbackInfo callbackInfo) {
-        // We don't want NoJumpDelay to interfere with AirJump which would lead to a Jetpack-like behavior
-        var noJumpDelay = ModuleNoJumpDelay.INSTANCE.getRunning() && !ModuleAirJump.INSTANCE.getAllowJump();
+        var noJumpDelay = ModuleNoJumpDelay.INSTANCE.getRunning();
 
         // The jumping cooldown would lead to very slow tower building
         var towerActive = ModuleScaffold.INSTANCE.getRunning() &&
@@ -247,10 +236,6 @@ public abstract class MixinLivingEntity extends MixinEntity {
 
     @Inject(method = "aiStep", at = @At(value = "FIELD", target = "Lnet/minecraft/world/entity/LivingEntity;jumping:Z", opcode = Opcodes.GETFIELD))
     private void hookAirJump(CallbackInfo callbackInfo) {
-        if (ModuleAirJump.INSTANCE.getAllowJump() && jumping && noJumpDelay == 0) {
-            this.jumpFromGround();
-            noJumpDelay = 10;
-        }
     }
 
     @Unique
@@ -263,13 +248,6 @@ public abstract class MixinLivingEntity extends MixinEntity {
         }
 
         var elytra = isFallFlying();
-        if (ModuleElytraRecast.INSTANCE.getRunning() && previousElytra && !elytra) {
-            Minecraft.getInstance().getSoundManager().stop(SoundEvents.ELYTRA_FLYING.location(),
-                    SoundSource.PLAYERS);
-            ModuleElytraRecast.INSTANCE.recastElytra();
-            noJumpDelay = 0;
-        }
-
         previousElytra = elytra;
     }
 

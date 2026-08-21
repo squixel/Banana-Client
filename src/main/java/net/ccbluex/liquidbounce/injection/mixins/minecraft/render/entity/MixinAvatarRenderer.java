@@ -18,10 +18,7 @@
  */
 package net.ccbluex.liquidbounce.injection.mixins.minecraft.render.entity;
 
-import net.ccbluex.liquidbounce.features.module.modules.combat.ModuleSwordBlock;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.HumanoidModel;
-import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Avatar;
@@ -39,23 +36,6 @@ public abstract class MixinAvatarRenderer {
     @Inject(method = "getArmPose(Lnet/minecraft/world/entity/Avatar;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/client/model/HumanoidModel$ArmPose;", at = @At("HEAD"), cancellable = true)
     private static void injectArmPose(
         Avatar player, ItemStack stack, InteractionHand hand, CallbackInfoReturnable<HumanoidModel.ArmPose> cir) {
-        LocalPlayer localPlayer = Minecraft.getInstance().player;
-        if (player == localPlayer
-            && ModuleSwordBlock.INSTANCE.getApplyToThirdPersonView()
-        ) {
-            switch (hand) {
-                case MAIN_HAND -> {
-                    if (ModuleSwordBlock.shouldAnimateSwordBlock(localPlayer, stack)) {
-                        cir.setReturnValue(HumanoidModel.ArmPose.BLOCK);
-                    }
-                }
-                case OFF_HAND -> {
-                    if (ModuleSwordBlock.INSTANCE.shouldHideOffhand()) {
-                        cir.setReturnValue(HumanoidModel.ArmPose.EMPTY);
-                    }
-                }
-            }
-        }
     }
 
 }

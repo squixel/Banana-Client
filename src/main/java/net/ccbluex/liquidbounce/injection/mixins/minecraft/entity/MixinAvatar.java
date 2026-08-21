@@ -19,7 +19,6 @@
 
 package net.ccbluex.liquidbounce.injection.mixins.minecraft.entity;
 
-import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoPose;
 import net.minecraft.world.entity.Avatar;
 import net.minecraft.world.entity.EntityDimensions;
 import net.minecraft.world.entity.Pose;
@@ -32,13 +31,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class MixinAvatar {
     /**
      * Sneak height fix
-     * @see net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoPose
      */
     @Inject(method = "getDefaultDimensions", at = @At("RETURN"), cancellable = true)
     private void hookGetBaseDimensions(Pose pose, CallbackInfoReturnable<EntityDimensions> cir) {
-        if (pose == Pose.CROUCHING) {
-            var dimensions = ModuleNoPose.INSTANCE.modifySneakHeight();  /* If module/setting is not enabled, modifySneakHeight() returns null */
-            if (dimensions != null) cir.setReturnValue(dimensions);
-        }
     }
 }

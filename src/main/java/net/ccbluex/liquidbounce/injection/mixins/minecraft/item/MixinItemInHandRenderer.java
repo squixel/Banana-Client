@@ -24,7 +24,6 @@ import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
-import net.ccbluex.liquidbounce.features.module.modules.combat.ModuleSwordBlock;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleAnimations;
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleSilentHotbar;
 import net.ccbluex.liquidbounce.utils.client.SilentHotbar;
@@ -136,10 +135,6 @@ public abstract class MixinItemInHandRenderer {
 
     @Inject(method = "submitArmWithItem", at = @At("HEAD"), cancellable = true)
     private void hideShield(AbstractClientPlayer player, float frameInterp, float xRot, InteractionHand hand, float attack, ItemStack itemStack, float inverseArmHeight, PoseStack poseStack, SubmitNodeCollector submitNodeCollector, int lightCoords, CallbackInfo ci) {
-        if (hand == InteractionHand.OFF_HAND && player == Minecraft.getInstance().player &&
-            ModuleSwordBlock.INSTANCE.shouldHideOffhand(itemStack)) {
-            ci.cancel();
-        }
     }
 
     @ModifyArg(method = "submitArmWithItem", at = @At(
@@ -205,9 +200,6 @@ public abstract class MixinItemInHandRenderer {
         ordinal = 0
     ))
     private ItemUseAnimation hookUseAction(ItemUseAnimation original, @Local(argsOnly = true, name = "itemStack") ItemStack itemStack, @Local(argsOnly = true, name = "player") AbstractClientPlayer player) {
-        if (ModuleSwordBlock.shouldAnimateSwordBlock(player, itemStack)) {
-            return ItemUseAnimation.BLOCK;
-        }
         return original;
     }
 
@@ -217,10 +209,6 @@ public abstract class MixinItemInHandRenderer {
         ordinal = 1
     ))
     private boolean hookIsUseItem(boolean original, @Local(argsOnly = true, name = "player") AbstractClientPlayer player) {
-        if (ModuleSwordBlock.shouldAnimateSwordBlock(player)) {
-            return true;
-        }
-
         return original;
     }
 
@@ -230,10 +218,6 @@ public abstract class MixinItemInHandRenderer {
         ordinal = 1
     ))
     private InteractionHand hookActiveHand(InteractionHand original, @Local(argsOnly = true, name = "player") AbstractClientPlayer player) {
-        if (ModuleSwordBlock.shouldAnimateSwordBlock(player)) {
-            return InteractionHand.MAIN_HAND;
-        }
-
         return original;
     }
 
@@ -243,10 +227,6 @@ public abstract class MixinItemInHandRenderer {
         ordinal = 2
     ))
     private int hookItemUseItem(int original, @Local(argsOnly = true, name = "player") AbstractClientPlayer player) {
-        if (ModuleSwordBlock.shouldAnimateSwordBlock(player)) {
-            return 7200;
-        }
-
         return original;
     }
 

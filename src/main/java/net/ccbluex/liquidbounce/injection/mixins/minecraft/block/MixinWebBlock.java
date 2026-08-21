@@ -19,8 +19,6 @@
 
 package net.ccbluex.liquidbounce.injection.mixins.minecraft.block;
 
-import net.ccbluex.liquidbounce.features.module.modules.movement.noweb.ModuleNoWeb;
-import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.InsideBlockEffectApplier;
@@ -40,9 +38,5 @@ public abstract class MixinWebBlock {
      */
     @Inject(method = "entityInside", at = @At("HEAD"), cancellable = true)
     private void hookEntityCollision(BlockState state, Level world, BlockPos pos, Entity entity, InsideBlockEffectApplier handler, boolean bl, CallbackInfo ci) {
-        if (ModuleNoWeb.INSTANCE.getRunning() && entity == Minecraft.getInstance().player &&
-                ModuleNoWeb.INSTANCE.handleEntityCollision(pos)) {
-            ci.cancel();
-        }
     }
 }
