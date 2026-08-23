@@ -58,47 +58,34 @@ import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleAntiCheatDete
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleAntiStaff
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleAutoAccount
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleAutoConfig
-import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleElytraSwap
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleFlagCheck
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleItemScroller
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModuleMacros
 import net.ccbluex.liquidbounce.features.module.modules.misc.ModulePacketLogger
 import net.ccbluex.liquidbounce.features.module.modules.misc.antibot.ModuleAntiBot
 import net.ccbluex.liquidbounce.features.module.modules.misc.nameprotect.ModuleNameProtect
-import net.ccbluex.liquidbounce.features.module.modules.misc.reporthelper.ModuleReportHelper
 import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleAvoidHazards
 import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleNoJumpDelay
 import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleSprint
 import net.ccbluex.liquidbounce.features.module.modules.movement.ModuleSnapTap
 import net.ccbluex.liquidbounce.features.module.modules.movement.autododge.ModuleAutoDodge
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAntiAFK
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAntiExploit
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoBreak
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoFish
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoRespawn
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoWalk
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoWindCharge
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleBlink
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleChestCleaner
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleEagle
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleFastExp
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleFastUse
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleNoBlockInteract
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleNoEntityInteract
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleNoRotateSet
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleNoSlotSet
-import net.ccbluex.liquidbounce.features.module.modules.player.ModulePotionSpoof
-import net.ccbluex.liquidbounce.features.module.modules.player.ModuleReach
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleReplenish
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleSmartEat
-import net.ccbluex.liquidbounce.features.module.modules.player.antivoid.ModuleAntiVoid
 import net.ccbluex.liquidbounce.features.module.modules.player.autobuff.ModuleAutoBuff
 import net.ccbluex.liquidbounce.features.module.modules.player.ModuleAutoCrafter
-import net.ccbluex.liquidbounce.features.module.modules.player.autoqueue.ModuleAutoQueue
-import net.ccbluex.liquidbounce.features.module.modules.player.autoshop.ModuleAutoShop
 import net.ccbluex.liquidbounce.features.module.modules.player.cheststealer.ModuleChestStealer
 import net.ccbluex.liquidbounce.features.module.modules.player.invcleaner.ModuleInventoryCleaner
-import net.ccbluex.liquidbounce.features.module.modules.player.nofall.ModuleNoFall
 import net.ccbluex.liquidbounce.features.module.modules.player.offhand.ModuleOffhand
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleAntiBlind
 import net.ccbluex.liquidbounce.features.module.modules.render.ModuleBlockESP
@@ -374,8 +361,6 @@ object ModuleManager : EventListener, Collection<ClientModule> by modules {
             ModuleMacros,
             ModuleNameProtect,
             ModuleAutoAccount,
-            ModuleElytraSwap,
-            ModuleReportHelper,
             ModuleAntiStaff,
             ModuleFlagCheck,
             ModulePacketLogger,
@@ -389,34 +374,23 @@ object ModuleManager : EventListener, Collection<ClientModule> by modules {
             ModuleSnapTap,
 
             // Player
-            ModuleAntiVoid,
             ModuleAntiAFK,
-            ModuleAntiExploit,
             ModuleAutoBreak,
             ModuleAutoCrafter,
-            ModuleAutoFish,
             ModuleAutoRespawn,
-            ModuleAutoWindCharge,
             ModuleOffhand,
-            ModuleAutoShop,
             ModuleAutoWalk,
-            ModuleBlink,
             ModuleChestCleaner,
             ModuleChestStealer,
             ModuleEagle,
             ModuleFastExp,
-            ModuleFastUse,
             ModuleInventoryCleaner,
             ModuleNoBlockInteract,
             ModuleNoEntityInteract,
-            ModuleNoFall,
             ModuleNoRotateSet,
             ModuleNoSlotSet,
-            ModuleReach,
-            ModuleAutoQueue,
             ModuleSmartEat,
             ModuleReplenish,
-            ModulePotionSpoof,
 
             // Render
             ModuleAntiBlind,
