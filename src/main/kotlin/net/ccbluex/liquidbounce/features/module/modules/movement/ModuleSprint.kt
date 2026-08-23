@@ -46,7 +46,7 @@ import net.ccbluex.liquidbounce.utils.kotlin.Priority
  * Sprints automatically.
  */
 
-object ModuleSprint : ClientModule("Sprint", ModuleCategories.MOVEMENT) {
+object ModuleSprint : ClientModule("Auto Sprint", ModuleCategories.MOVEMENT) {
 
     private enum class SprintMode(override val tag: String) : Tagged {
         LEGIT("Legit"),

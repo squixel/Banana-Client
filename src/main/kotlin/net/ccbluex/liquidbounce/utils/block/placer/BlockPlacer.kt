@@ -77,8 +77,8 @@ class BlockPlacer(
     allowSupportPlacements: Boolean = true
 ) : ValueGroup(name), EventListener {
 
-    val range by float("Range", 4.5f, 1f..6f)
-    val wallRange by float("WallRange", 4.5f, 0f..6f)
+    val range by float("Range", 3f, 1f..3f)
+    val wallRange by float("WallRange", 3f, 0f..3f)
     val cooldown by intRange("Cooldown", 1..2, 0..40, "ticks")
     val swingMode by enumChoice("Swing", SwingMode.DO_NOT_HIDE)
 
@@ -104,7 +104,7 @@ class BlockPlacer(
     val slotResetDelay by intRange("SlotResetDelay", 4..6, 0..40, "ticks")
 
     val rotationMode = modes(this, "RotationMode") {
-        arrayOf(NormalRotationMode(it, this), NoRotationMode(it, this))
+        arrayOf(NormalRotationMode(it, this))
     }
 
     val support = SupportFeature(this)

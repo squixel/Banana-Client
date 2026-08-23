@@ -48,9 +48,8 @@ import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball
  * Shoots back incoming projectiles around you.
  */
 object ModuleProjectilePuncher : ClientModule(
-    "ProjectilePuncher",
+    "Anti Fireball",
     ModuleCategories.WORLD,
-    aliases = listOf("AntiFireball")
 ) {
 
     private val clicker = tree(Clicker(ModuleProjectilePuncher, mc.options.keyAttack, null))
