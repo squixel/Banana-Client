@@ -17,7 +17,6 @@
     import {isAnniversary} from "../../../util/utils";
 
     let regularButtonsShown = true;
-    let clientButtonsShown = false;
     let panoramaName = "26.2";
 
     onMount(async () => {
@@ -42,20 +41,6 @@
         const result = await cyclePanorama();
         panoramaName = result.displayName;
     }
-
-    function toggleButtons() {
-        if (clientButtonsShown) {
-            clientButtonsShown = false;
-            setTimeout(() => {
-                regularButtonsShown = true;
-            }, 750);
-        } else {
-            regularButtonsShown = false;
-            setTimeout(() => {
-                clientButtonsShown = true;
-            }, 750);
-        }
-    }
 </script>
 
 <div class="title-screen">
@@ -74,14 +59,8 @@
                     <ChildButton title="Realms" icon="realms" {parentHovered}
                                  on:click={() => openScreen("multiplayer_realms")}/>
                 </MainButton>
-                <MainButton title="LiquidBounce" icon="liquidbounce" on:click={toggleButtons} index={2}/>
+                <MainButton title="Client Settings" icon="liquidbounce" on:click={() => openScreen("clickgui")} index={2}/>
                 <MainButton title="Options" icon="options" on:click={() => openScreen("options")} index={3}/>
-            {:else if clientButtonsShown}
-                <MainButton title="Proxy Manager" icon="proxymanager" on:click={() => openScreen("proxymanager")}
-                            index={0}/>
-                <MainButton title="Click GUI" icon="clickgui" on:click={() => openScreen("clickgui")} index={1}/>
-                <!-- <MainButton title="Scripts" icon="scripts" index={2}/> -->
-                <MainButton title="Back" icon="back-large" on:click={toggleButtons} index={2}/>
             {/if}
         </div>
 
