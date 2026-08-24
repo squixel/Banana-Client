@@ -59,6 +59,9 @@ import net.ccbluex.liquidbounce.utils.render.registerTexture
 import net.minecraft.client.multiplayer.PlayerInfo
 import net.minecraft.client.player.AbstractClientPlayer
 import net.minecraft.core.ClientAsset
+import net.minecraft.network.chat.Style
+import net.minecraft.util.FormattedCharSequence
+import net.minecraft.util.FormattedCharSink
 import net.minecraft.world.entity.player.PlayerModelType
 import net.minecraft.world.entity.player.PlayerSkin
 import okhttp3.MultipartBody
@@ -76,6 +79,8 @@ object ModuleSkinChanger : ClientModule("Nick Hider", ModuleCategories.RENDER) {
      * as PlayerListEntry is unreliable on some servers.
      */
     private val allowMixinAbstractClientPlayerEntity by boolean("ForceOverride", false)
+
+    private val nick by text("Nick", "")
 
     private val uploadSkin = boolean("UploadSkin", false)
 
@@ -252,6 +257,66 @@ object ModuleSkinChanger : ClientModule("Nick Hider", ModuleCategories.RENDER) {
         }
 
     val skinTextures: Supplier<PlayerSkin>? get() = mode.activeMode.skinTextures
+
+    fun isNickActive(): Boolean = running && nick.trim().isNotEmpty()
+
+    fun replaceNick(original: String): String {
+        if (!running) return original
+        val n = nick.trim()
+        if (n.isEmpty()) return original
+        val realName = try { mc.user.name } catch (_: Exception) { return original }
+        if (realName.isBlank() || n == realName) return original
+        return original.replace(realName, n)
+    }
+
+    fun wrapNick(original: FormattedCharSequence): FormattedCharSequence {
+        if (!running) return original
+        val n = nick.trim()
+        if (n.isEmpty()) return original
+        val realName = try { mc.user.name } catch (_: Exception) { return original }
+        if (realName.isBlank() || n == realName) return original
+        return NickCharSequence(original, realName, n)
+    }
+
+    private class NickCharSequence(
+        private val original: FormattedCharSequence,
+        private val realName: String,
+        private val nick: String,
+    ) : FormattedCharSequence {
+        override fun accept(visitor: FormattedCharSink): Boolean {
+            val styles = mutableListOf<Style>()
+            val codePoints = mutableListOf<Int>()
+            original.accept { _, style, codePoint ->
+                styles.add(style)
+                codePoints.add(codePoint)
+                true
+            }
+            return emitWithReplacement(visitor, styles, codePoints)
+        }
+
+        private fun emitWithReplacement(
+            visitor: FormattedCharSink,
+            styles: List<Style>,
+            codePoints: List<Int>,
+        ): Boolean {
+            val text = buildString { for (cp in codePoints) appendCodePoint(cp) }
+            var i = 0
+            var idx = 0
+            while (i < codePoints.size) {
+                if (text.startsWith(realName, i)) {
+                    val style = styles[i]
+                    for (ch in nick) {
+                        if (!visitor.accept(idx++, style, ch.code)) return false
+                    }
+                    i += realName.length
+                } else {
+                    if (!visitor.accept(idx++, styles[i], codePoints[i])) return false
+                    i++
+                }
+            }
+            return true
+        }
+    }
 
     @JvmStatic
     fun shouldApplyChanges(): Boolean =

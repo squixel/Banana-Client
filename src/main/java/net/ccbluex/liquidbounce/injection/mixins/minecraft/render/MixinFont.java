@@ -21,6 +21,7 @@ package net.ccbluex.liquidbounce.injection.mixins.minecraft.render;
 
 import com.llamalad7.mixinextras.injector.ModifyReceiver;
 import net.ccbluex.liquidbounce.features.module.modules.misc.nameprotect.ModuleNameProtect;
+import net.ccbluex.liquidbounce.features.module.modules.render.ModuleSkinChanger;
 import net.minecraft.client.gui.Font;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.util.FormattedCharSink;
@@ -40,7 +41,7 @@ public abstract class MixinFont {
         )
     )
     private String injectNameProtectA(String text) {
-        return ModuleNameProtect.INSTANCE.replace(text);
+        return ModuleNameProtect.INSTANCE.replace(ModuleSkinChanger.INSTANCE.replaceNick(text));
     }
 
     @ModifyReceiver(
@@ -48,15 +49,17 @@ public abstract class MixinFont {
         at = @At(value = "INVOKE", target = "Lnet/minecraft/util/FormattedCharSequence;accept(Lnet/minecraft/util/FormattedCharSink;)Z")
     )
     private FormattedCharSequence injectNameProtectB(FormattedCharSequence instance, FormattedCharSink formattedCharSink) {
-        return ModuleNameProtect.INSTANCE.wrap(instance);
+        return ModuleNameProtect.INSTANCE.wrap(ModuleSkinChanger.INSTANCE.wrapNick(instance));
     }
 
     @ModifyArg(method = "width(Ljava/lang/String;)I", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/StringSplitter;stringWidth(Ljava/lang/String;)F"), index = 0)
     private @Nullable String injectNameProtectWidthA(@Nullable String text) {
-        if (text != null && ModuleNameProtect.INSTANCE.getRunning()) {
-            return ModuleNameProtect.INSTANCE.replace(text);
+        if (text != null) {
+            text = ModuleSkinChanger.INSTANCE.replaceNick(text);
         }
-
+        if (text != null && ModuleNameProtect.INSTANCE.getRunning()) {
+            text = ModuleNameProtect.INSTANCE.replace(text);
+        }
         return text;
     }
 
@@ -64,7 +67,7 @@ public abstract class MixinFont {
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/StringSplitter;stringWidth(Lnet/minecraft/util/FormattedCharSequence;)F"),
             index = 0)
     private FormattedCharSequence injectNameProtectWidthB(FormattedCharSequence text) {
-        return ModuleNameProtect.INSTANCE.wrap(text);
+        return ModuleNameProtect.INSTANCE.wrap(ModuleSkinChanger.INSTANCE.wrapNick(text));
     }
 
 }

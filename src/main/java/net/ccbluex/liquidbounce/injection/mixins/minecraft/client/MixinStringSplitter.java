@@ -19,6 +19,7 @@
 package net.ccbluex.liquidbounce.injection.mixins.minecraft.client;
 
 import net.ccbluex.liquidbounce.features.module.modules.misc.nameprotect.ModuleNameProtect;
+import net.ccbluex.liquidbounce.features.module.modules.render.ModuleSkinChanger;
 import net.minecraft.client.StringSplitter;
 import net.minecraft.network.chat.FormattedText;
 import net.minecraft.network.chat.Style;
@@ -42,13 +43,15 @@ public abstract class MixinStringSplitter {
 
     @Inject(method = "stringWidth(Lnet/minecraft/network/chat/FormattedText;)F", at = @At("HEAD"), cancellable = true)
     private void injectNameProtectWidthB(FormattedText text, CallbackInfoReturnable<Float> cir) {
-        if (!ModuleNameProtect.INSTANCE.getRunning()) {
+        if (!ModuleNameProtect.INSTANCE.getRunning() && !ModuleSkinChanger.INSTANCE.isNickActive()) {
             return;
         }
 
         MutableFloat mutableFloat = new MutableFloat();
         text.visit((style, asString) -> {
-            StringDecomposer.iterateFormatted(ModuleNameProtect.INSTANCE.replace(asString), style, (_, stylex, codePoint) -> {
+            String processed = ModuleSkinChanger.INSTANCE.replaceNick(asString);
+            processed = ModuleNameProtect.INSTANCE.replace(processed);
+            StringDecomposer.iterateFormatted(processed, style, (_, stylex, codePoint) -> {
                 mutableFloat.add(widthProvider.getWidth(codePoint, stylex));
                 return true;
             });
