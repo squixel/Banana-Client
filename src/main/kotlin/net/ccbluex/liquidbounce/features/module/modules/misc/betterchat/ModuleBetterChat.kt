@@ -46,7 +46,7 @@ import org.lwjgl.glfw.GLFW
  *
  * Quality of life improvements to the in-game chat.
  */
-object ModuleBetterChat : ClientModule("BetterChat", ModuleCategories.RENDER, aliases = listOf("AntiSpam")) {
+object ModuleBetterChat : ClientModule("BetterChat", ModuleCategories.LEGIT, aliases = listOf("AntiSpam")) {
     private val features by multiEnumChoice("Features",
         Features.INFINITE,
         Features.ANTI_CLEAR,

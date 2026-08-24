@@ -41,7 +41,7 @@ import net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket
 /**
  * Notifies you about staff actions.
  */
-object ModuleAntiStaff : ClientModule("AntiStaff", ModuleCategories.MISC) {
+object ModuleAntiStaff : ClientModule("AntiStaff", ModuleCategories.DEBUG) {
 
     private val showInTabList by boolean("ShowInTabList", true)
     private val serverStaffList = hashMapOf<String, Set<String>>()

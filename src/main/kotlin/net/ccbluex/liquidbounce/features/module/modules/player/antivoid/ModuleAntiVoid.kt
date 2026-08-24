@@ -39,7 +39,7 @@ import net.minecraft.world.phys.Vec3
  * AntiVoid module protects the player from falling into the void by simulating
  * future movements and taking action if necessary.
  */
-object ModuleAntiVoid : ClientModule("AntiVoid", ModuleCategories.PLAYER) {
+object ModuleAntiVoid : ClientModule("AntiVoid", ModuleCategories.PVP) {
 
     val mode = choices(
         "Mode", AntiVoidGhostBlockMode, arrayOf(

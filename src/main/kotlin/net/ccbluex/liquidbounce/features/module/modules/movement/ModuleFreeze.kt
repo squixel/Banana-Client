@@ -59,7 +59,7 @@ import kotlin.random.Random
  *
  * Allows you to freeze yourself without the server knowing.
  */
-object ModuleFreeze : ClientModule("Freeze", ModuleCategories.MOVEMENT, disableOnQuit = true) {
+object ModuleFreeze : ClientModule("Freeze", ModuleCategories.PVP, disableOnQuit = true) {
 
     private val modes = choices("Mode", Stationary, arrayOf(Queue, Cancel, Stationary))
         .apply { tagBy(this) }

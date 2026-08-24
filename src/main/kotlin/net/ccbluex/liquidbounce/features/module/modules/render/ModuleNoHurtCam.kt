@@ -27,4 +27,4 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  * Disables the hurt cam effect when getting hurt.
  */
 
-object ModuleNoHurtCam : ClientModule("NoHurtCam", ModuleCategories.RENDER)
+object ModuleNoHurtCam : ClientModule("NoHurtCam", ModuleCategories.LEGIT)

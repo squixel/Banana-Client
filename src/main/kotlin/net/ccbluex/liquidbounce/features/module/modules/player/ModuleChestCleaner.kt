@@ -40,7 +40,7 @@ import net.minecraft.client.gui.screens.inventory.InventoryScreen
  *
  */
 object ModuleChestCleaner : ClientModule(
-    "ChestCleaner", ModuleCategories.PLAYER,
+    "ChestCleaner", ModuleCategories.BASE,
     aliases = listOf("ContainerCleaner")
 ) {
     private val filter by enumChoice("Filter", Filter.WHITELIST)

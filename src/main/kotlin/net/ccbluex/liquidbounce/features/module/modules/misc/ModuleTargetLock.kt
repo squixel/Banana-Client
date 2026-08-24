@@ -39,7 +39,7 @@ import net.minecraft.client.player.AbstractClientPlayer
  * Locks on to a target and prevents targeting other entities,
  * either [Temporary]ly on attack or by [Filter]ing by username.
  */
-object ModuleTargetLock : ClientModule("TargetLock", ModuleCategories.MISC) {
+object ModuleTargetLock : ClientModule("TargetLock", ModuleCategories.LEGIT) {
 
     init {
         doNotIncludeAlways()

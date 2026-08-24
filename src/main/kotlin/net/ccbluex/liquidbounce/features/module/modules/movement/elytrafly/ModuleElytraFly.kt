@@ -40,7 +40,7 @@ import net.minecraft.world.item.Items
  *
  * Makes elytra flying easier to control.
  */
-object ModuleElytraFly : ClientModule("ElytraFly", ModuleCategories.MOVEMENT) {
+object ModuleElytraFly : ClientModule("ElytraFly", ModuleCategories.PVP) {
 
     private val instant by multiEnumChoice("Instant", Instant.STOP)
 

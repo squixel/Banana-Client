@@ -46,7 +46,7 @@ import net.minecraft.world.item.BowItem
 import net.minecraft.world.item.ItemStack
 import net.minecraft.world.phys.AABB
 
-object ModuleMurderMystery : ClientModule("MurderMystery", ModuleCategories.RENDER) {
+object ModuleMurderMystery : ClientModule("MurderMystery", ModuleCategories.VISUALS) {
     var playHurt = false
     var playBow = false
 

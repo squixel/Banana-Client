@@ -32,7 +32,7 @@ import net.ccbluex.liquidbounce.utils.collection.ExpiringList.Companion.Expiring
 import net.ccbluex.liquidbounce.utils.math.Easing
 import net.minecraft.world.phys.Vec3
 
-object ModuleJumpEffect : ClientModule("JumpEffect", ModuleCategories.RENDER) {
+object ModuleJumpEffect : ClientModule("JumpEffect", ModuleCategories.VISUALS) {
 
     private val endRadius by floatRange("EndRadius", 0.15F..0.8F, 0F..3F)
 

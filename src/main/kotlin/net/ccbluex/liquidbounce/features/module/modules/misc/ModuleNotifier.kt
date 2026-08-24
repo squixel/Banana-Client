@@ -55,7 +55,7 @@ import java.util.UUID
  *
  * Notifies you about all kinds of events.
  */
-object ModuleNotifier : ClientModule("Notifier", ModuleCategories.MISC) {
+object ModuleNotifier : ClientModule("Notifier", ModuleCategories.LEGIT) {
 
     init {
         doNotIncludeAlways()

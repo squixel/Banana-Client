@@ -37,7 +37,7 @@ import net.ccbluex.liquidbounce.utils.kotlin.random
  *
  * Makes it look as if you were derping around.
  */
-object ModuleDerp : ClientModule("Derp", ModuleCategories.FUN) {
+object ModuleDerp : ClientModule("Derp", ModuleCategories.LEGIT) {
 
     private val yawMode = choices("Yaw", YawRandom,
         arrayOf(YawStatic, YawOffset, YawRandom, YawJitter, YawSpin))

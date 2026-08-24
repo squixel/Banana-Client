@@ -43,7 +43,7 @@ import net.minecraft.util.Util
 import net.minecraft.world.entity.Entity
 import java.util.function.Function
 
-object ModuleChams : ClientModule("Chams", ModuleCategories.RENDER) {
+object ModuleChams : ClientModule("Chams", ModuleCategories.VISUALS) {
 
     private val supportedRenderTypes: Set<String> = hashSetOf(
         "armor_cutout_no_cull",

@@ -55,7 +55,7 @@ import net.minecraft.world.phys.shapes.Shapes
  *
  * Prevents you walking into blocks that might be malicious for you.
  */
-object ModuleAvoidHazards : ClientModule("AvoidHazards", ModuleCategories.MOVEMENT) {
+object ModuleAvoidHazards : ClientModule("AvoidHazards", ModuleCategories.BASE) {
     private var mode by enumChoice("Mode", AvoidMode.SHAPE)
     private val avoid by multiEnumChoice("Avoid", Avoid.entries)
 

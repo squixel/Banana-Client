@@ -64,7 +64,7 @@ import java.util.concurrent.ConcurrentHashMap
  *
  * @author ccetl
  */
-object ModulePacketLogger : ClientModule("PacketLogger", ModuleCategories.MISC) {
+object ModulePacketLogger : ClientModule("PacketLogger", ModuleCategories.DEBUG) {
 
     private val filter by enumChoice("Filter", Filter.BLACKLIST)
     private val clientPackets by c2sPackets("C2SPackets", sortedSetOf())

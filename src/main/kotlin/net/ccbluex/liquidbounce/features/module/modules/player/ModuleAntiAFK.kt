@@ -47,7 +47,7 @@ import kotlin.random.Random
  * Prevents you from being kicked for AFK.
  */
 
-object ModuleAntiAFK : ClientModule("AntiAFK", ModuleCategories.PLAYER) {
+object ModuleAntiAFK : ClientModule("AntiAFK", ModuleCategories.LEGIT) {
     private val modes = choices(
         "Mode", RandomInteraction, arrayOf(
             OldMode, RandomInteraction, CustomMode

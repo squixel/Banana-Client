@@ -28,7 +28,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  * @author sqlerrorthing
  */
 @Suppress("MagicNumber")
-object ModuleAspect : ClientModule("Aspect", ModuleCategories.RENDER) {
+object ModuleAspect : ClientModule("Aspect", ModuleCategories.LEGIT) {
     private val ratioPercentage by int("Ratio", 100, 1..300, suffix = "%")
 
     @JvmStatic

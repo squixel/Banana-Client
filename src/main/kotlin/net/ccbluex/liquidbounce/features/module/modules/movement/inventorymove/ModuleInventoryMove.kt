@@ -58,7 +58,7 @@ import org.lwjgl.glfw.GLFW
  * Allows you to walk while an inventory is opened.
  */
 
-object ModuleInventoryMove : ClientModule("InventoryMove", ModuleCategories.MOVEMENT) {
+object ModuleInventoryMove : ClientModule("InventoryMove", ModuleCategories.PVP) {
 
     private val behavior by enumChoice("Behavior", Behaviour.NORMAL).also(::tagBy)
 

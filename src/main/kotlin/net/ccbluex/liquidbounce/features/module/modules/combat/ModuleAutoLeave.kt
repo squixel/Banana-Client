@@ -30,7 +30,7 @@ import net.minecraft.core.component.DataComponents
  *
  * Automatically makes you leave the server whenever your health is low.
  */
-object ModuleAutoLeave : ClientModule("AutoLeave", ModuleCategories.COMBAT) {
+object ModuleAutoLeave : ClientModule("AutoLeave", ModuleCategories.PVP) {
 
     private val health by float("Health", 8f, 0f..20f, "HP")
     /**

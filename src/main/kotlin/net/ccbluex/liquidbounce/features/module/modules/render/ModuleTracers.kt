@@ -45,7 +45,7 @@ import net.ccbluex.liquidbounce.utils.math.toVec3f
  * Draws a line to every entity a certain radius.
  */
 
-object ModuleTracers : ClientModule("Tracers", ModuleCategories.RENDER) {
+object ModuleTracers : ClientModule("Tracers", ModuleCategories.VISUALS) {
 
     private val modes = choices("ColorMode", 0) {
         arrayOf(

@@ -32,7 +32,7 @@ import net.minecraft.client.CameraType.THIRD_PERSON_BACK
 import net.minecraft.client.CameraType.THIRD_PERSON_FRONT
 
 object ModuleFreeLook : ClientModule(
-    "FreeLook", ModuleCategories.RENDER, disableOnQuit = true, bindAction = InputBind.BindAction.HOLD
+    "FreeLook", ModuleCategories.LEGIT, disableOnQuit = true, bindAction = InputBind.BindAction.HOLD
 ) {
 
     private val perspective by enumChoice("Perspective", PerspectiveChoice.BACK)

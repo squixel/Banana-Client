@@ -45,7 +45,7 @@ import kotlin.time.Duration.Companion.milliseconds
  *
  * Lets you execute chat messages or item actions using custom keybinds.
  */
-object ModuleMacros : ClientModule("Macros", ModuleCategories.MISC) {
+object ModuleMacros : ClientModule("Macros", ModuleCategories.BASE) {
 
     /** We don't have mutable value group list yet */
     private const val COUNT = 5

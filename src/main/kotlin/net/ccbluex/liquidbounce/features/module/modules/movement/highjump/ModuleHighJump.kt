@@ -32,7 +32,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Allows you to jump higher.
  */
-object ModuleHighJump : ClientModule("HighJump", ModuleCategories.MOVEMENT) {
+object ModuleHighJump : ClientModule("HighJump", ModuleCategories.PVP) {
 
     private val modes = choices(
         "Mode", Vanilla, arrayOf(

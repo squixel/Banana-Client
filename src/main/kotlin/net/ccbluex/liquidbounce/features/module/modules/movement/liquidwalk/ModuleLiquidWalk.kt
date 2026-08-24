@@ -36,7 +36,7 @@ import net.minecraft.world.level.block.LiquidBlock
  */
 object ModuleLiquidWalk : ClientModule(
     "LiquidWalk",
-    ModuleCategories.MOVEMENT,
+    ModuleCategories.PVP,
     aliases = listOf("Jesus", "WaterWalk")
 ) {
 

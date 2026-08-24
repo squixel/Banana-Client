@@ -46,7 +46,7 @@ import kotlin.random.Random
  *
  * Builds blocks to cover yourself.
  */
-object ModuleBlockIn : ClientModule("BlockIn", ModuleCategories.WORLD, disableOnQuit = true) {
+object ModuleBlockIn : ClientModule("BlockIn", ModuleCategories.PVP, disableOnQuit = true) {
 
     private val blockPlacer = tree(BlockPlacer("Placer", this, Priority.NORMAL, ::slotFinder))
     private val autoDisable by boolean("AutoDisable", true)

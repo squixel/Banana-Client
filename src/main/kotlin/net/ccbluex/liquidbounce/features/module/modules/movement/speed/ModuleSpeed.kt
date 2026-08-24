@@ -61,7 +61,7 @@ import java.util.function.BooleanSupplier
  *
  * Allows you to move faster.
  */
-object ModuleSpeed : ClientModule("Speed", ModuleCategories.MOVEMENT) {
+object ModuleSpeed : ClientModule("Speed", ModuleCategories.PVP) {
 
     /**
      * Initialize speeds choices independently

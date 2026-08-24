@@ -36,7 +36,7 @@ import kotlin.time.Duration.Companion.milliseconds
 /**
  * Automatically solves chat game riddles.
  */
-object ModuleAutoChatGame : ClientModule("AutoChatGame", ModuleCategories.MISC) {
+object ModuleAutoChatGame : ClientModule("AutoChatGame", ModuleCategories.BASE) {
 
     init {
         doNotIncludeAlways()

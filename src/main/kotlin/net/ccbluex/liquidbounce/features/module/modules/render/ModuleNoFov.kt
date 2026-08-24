@@ -28,7 +28,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Changes FOV value.
  */
-object ModuleNoFov : ClientModule("NoFOV", ModuleCategories.RENDER) {
+object ModuleNoFov : ClientModule("NoFOV", ModuleCategories.LEGIT) {
 
     val mode = choices("Mode", ConstantFov, arrayOf(ConstantFov, Custom))
 

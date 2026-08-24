@@ -41,7 +41,7 @@ import org.joml.Vector2f
  *
  * Makes player name tags more visible and adds useful information.
  */
-object ModuleNametags : ClientModule("Nametags", ModuleCategories.RENDER) {
+object ModuleNametags : ClientModule("Nametags", ModuleCategories.VISUALS) {
 
     init {
         tree(NametagTextFormatter)

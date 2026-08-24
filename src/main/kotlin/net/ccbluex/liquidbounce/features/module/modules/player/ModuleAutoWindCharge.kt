@@ -40,7 +40,7 @@ import net.minecraft.world.item.Items
 /**
  * Uses wind charges to boost yourself up when holding jump.
  */
-object ModuleAutoWindCharge : ClientModule("AutoWindCharge", ModuleCategories.PLAYER) {
+object ModuleAutoWindCharge : ClientModule("AutoWindCharge", ModuleCategories.PVP) {
 
     private object Rotate : ToggleableValueGroup(this, "Rotate", true) {
         val rotations = tree(RotationsValueGroup(this))

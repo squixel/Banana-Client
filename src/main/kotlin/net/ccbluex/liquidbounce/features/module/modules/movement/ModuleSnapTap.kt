@@ -35,7 +35,7 @@ import org.lwjgl.glfw.GLFW
  * Prioritize the last pressed movement key.
  */
 
-object ModuleSnapTap : ClientModule("SnapTap", ModuleCategories.MOVEMENT, aliases = listOf("NullMove", "SOCD")) {
+object ModuleSnapTap : ClientModule("SnapTap", ModuleCategories.LEGIT, aliases = listOf("NullMove", "SOCD")) {
 
     private class AxisState {
         var holdingNegative = false // Left Key

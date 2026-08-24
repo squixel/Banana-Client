@@ -50,7 +50,7 @@ import net.minecraft.world.phys.Vec3
  * Allows you to see where projectile items will land.
  */
 @Suppress("MagicNumber")
-object ModuleTrajectories : ClientModule("Trajectories", ModuleCategories.RENDER) {
+object ModuleTrajectories : ClientModule("Trajectories", ModuleCategories.VISUALS) {
     private val maxSimulatedTicks by int("MaxSimulatedTicks", 240, 1..1000, "ticks")
     private val maxRenderDistance by int("MaxRenderDistance", 96, 16..512, "m")
     private val cullBehindPlayer by boolean("CullBehindPlayer", false)

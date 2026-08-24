@@ -71,7 +71,7 @@ import java.io.IOException
 import java.util.function.Supplier
 import kotlin.time.Duration.Companion.seconds
 
-object ModuleSkinChanger : ClientModule("Nick Hider", ModuleCategories.RENDER) {
+object ModuleSkinChanger : ClientModule("Nick Hider", ModuleCategories.LEGIT) {
 
     /**
      * Changes the player model by forcefully modifying

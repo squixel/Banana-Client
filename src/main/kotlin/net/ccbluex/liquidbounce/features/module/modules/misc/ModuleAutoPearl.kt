@@ -63,7 +63,7 @@ private const val MAX_SIMULATED_TICKS = 240
  */
 object ModuleAutoPearl : ClientModule(
     "AutoPearl",
-    ModuleCategories.COMBAT,
+    ModuleCategories.PVP,
     aliases = listOf("PearlFollower", "PearlTarget")
 ) {
 

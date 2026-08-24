@@ -38,7 +38,7 @@ import net.minecraft.world.item.ItemStack
  * Drops items from the inventory in a random order to make it look like the player is vomiting.
  * If the player is in creative mode, the player will drop random block items.
  */
-object ModuleVomit : ClientModule("Vomit", ModuleCategories.FUN) {
+object ModuleVomit : ClientModule("Vomit", ModuleCategories.LEGIT) {
 
     private val inventoryConstraints = tree(PlayerInventoryConstraints())
     private val random = RandomSource.create()

@@ -58,7 +58,7 @@ import kotlin.time.Duration.Companion.milliseconds
  * Automatically buys specific items in a BedWars shop.
  */
 @Suppress("TooManyFunctions")
-object ModuleAutoShop : ClientModule("AutoShop", ModuleCategories.PLAYER) {
+object ModuleAutoShop : ClientModule("AutoShop", ModuleCategories.BASE) {
 
     private val shopConfig by enumChoice("Config", ShopConfigPreset.PIKA_NETWORK).onChanged {
         loadAutoShopConfig(it)

@@ -43,7 +43,7 @@ import net.minecraft.world.entity.vehicle.minecart.AbstractMinecart
  * The idea behind this module originates from the video
  * "2b2t's WAR Against Chicken Lag" https://www.youtube.com/watch?v=Qqmz76Z5az0
  */
-object ModuleCombineMobs : ClientModule("CombineMobs", ModuleCategories.RENDER) {
+object ModuleCombineMobs : ClientModule("CombineMobs", ModuleCategories.VISUALS) {
 
     @JvmRecord
     private data class CombineKey(val type: EntityType<*>, val babyGroup: Boolean)

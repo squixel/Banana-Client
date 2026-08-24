@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.features.module.modules.movement.terrainspeed.wa
  *
  * Move faster on specific surfaces.
  */
-object ModuleTerrainSpeed : ClientModule("TerrainSpeed", ModuleCategories.MOVEMENT, aliases = listOf("FastClimb")) {
+object ModuleTerrainSpeed : ClientModule("TerrainSpeed", ModuleCategories.PVP, aliases = listOf("FastClimb")) {
 
     init {
         tree(FastClimb)

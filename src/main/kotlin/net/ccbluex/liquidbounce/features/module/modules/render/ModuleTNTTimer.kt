@@ -44,7 +44,7 @@ import kotlin.math.sin
  *
  * Highlight the active TNTs.
  */
-object ModuleTNTTimer : ClientModule("TNTTimer", ModuleCategories.RENDER) {
+object ModuleTNTTimer : ClientModule("TNTTimer", ModuleCategories.LEGIT) {
 
     override val baseKey: String
         get() = "${ConfigSystem.KEY_PREFIX}.module.tntTimer"

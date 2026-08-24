@@ -30,7 +30,7 @@ import net.minecraft.client.gui.screens.DeathScreen
  *
  * Automatically respawns the player after dying.
  */
-object ModuleAutoRespawn : ClientModule("AutoRespawn", ModuleCategories.PLAYER) {
+object ModuleAutoRespawn : ClientModule("AutoRespawn", ModuleCategories.LEGIT) {
 
     // There is a delay until the button is clickable on the death screen (20 ticks)
     private val delay by int("Delay", 0, 0..20, "ticks")

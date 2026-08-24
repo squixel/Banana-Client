@@ -36,7 +36,7 @@ import org.joml.Vector4fc
  *
  * Override the ambience of the game
  */
-object ModuleCustomAmbience : ClientModule("Ambience Changer", ModuleCategories.RENDER) {
+object ModuleCustomAmbience : ClientModule("Ambience Changer", ModuleCategories.LEGIT) {
 
     val weather = enumChoice("Weather", WeatherType.SNOWY)
     private val time = enumChoice("Time", TimeType.NIGHT)

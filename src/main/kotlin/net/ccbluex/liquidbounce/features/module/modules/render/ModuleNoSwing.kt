@@ -27,7 +27,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Disables the swing effect.
  */
-object ModuleNoSwing : ClientModule("NoSwing", ModuleCategories.RENDER) {
+object ModuleNoSwing : ClientModule("NoSwing", ModuleCategories.LEGIT) {
     private val hideFor by multiEnumChoice("HideFor", HideFor.entries)
 
     fun shouldHideForServer() = this.running && HideFor.SERVER in hideFor

@@ -57,7 +57,7 @@ import java.util.function.Predicate
  *
  * Manages your offhand.
  */
-object ModuleOffhand : ClientModule("Auto Offhand", ModuleCategories.PLAYER) {
+object ModuleOffhand : ClientModule("Auto Offhand", ModuleCategories.PVP) {
 
     private val inventoryConstraints = tree(PlayerInventoryConstraints())
     private val switchMode by enumChoice(

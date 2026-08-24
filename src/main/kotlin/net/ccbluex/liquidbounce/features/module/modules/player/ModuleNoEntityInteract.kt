@@ -38,7 +38,7 @@ import java.util.SequencedSet
 /**
  * Skip crosshair entity targets.
  */
-object ModuleNoEntityInteract : ClientModule("NoEntityInteract", ModuleCategories.PLAYER) {
+object ModuleNoEntityInteract : ClientModule("NoEntityInteract", ModuleCategories.LEGIT) {
 
     private fun defaultEntityTypes(): SequencedSet<EntityType<*>> {
         return objectRBTreeSetOf(

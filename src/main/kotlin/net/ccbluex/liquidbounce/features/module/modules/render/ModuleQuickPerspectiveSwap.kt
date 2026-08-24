@@ -23,7 +23,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
 import net.ccbluex.liquidbounce.utils.input.InputBind
 
 object ModuleQuickPerspectiveSwap : ClientModule(
-    "QuickPerspectiveSwap", ModuleCategories.RENDER, disableOnQuit = true, bindAction = InputBind.BindAction.HOLD
+    "QuickPerspectiveSwap", ModuleCategories.LEGIT, disableOnQuit = true, bindAction = InputBind.BindAction.HOLD
 ) {
     val rearView by boolean("RearView", false)
 }

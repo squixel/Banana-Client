@@ -44,7 +44,7 @@ import net.ccbluex.liquidbounce.utils.kotlin.Priority
  *
  * Automatically throws away useless items and sorts them.
  */
-object ModuleInventoryCleaner : ClientModule("InventoryCleaner", ModuleCategories.PLAYER,
+object ModuleInventoryCleaner : ClientModule("InventoryCleaner", ModuleCategories.BASE,
     aliases = listOf("InventoryManager")
 ) {
 

@@ -43,7 +43,7 @@ import net.minecraft.world.item.crafting.display.SlotDisplayContext
  *
  * Automatically crafts items using the Recipe Book.
  */
-object ModuleAutoCrafter : ClientModule("AutoCrafter", ModuleCategories.PLAYER) {
+object ModuleAutoCrafter : ClientModule("AutoCrafter", ModuleCategories.BASE) {
 
     private val itemsToCraft by itemList(
         "ItemsToCraft", mutableListOf(

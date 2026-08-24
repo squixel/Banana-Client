@@ -38,7 +38,7 @@ import java.util.function.Predicate
  * Legit trick to build faster.
  */
 object ModuleEagle : ClientModule(
-    "Legit Scaffold", ModuleCategories.PLAYER,
+    "Legit Scaffold", ModuleCategories.PVP,
 ) {
 
     private val edgeDistance by floatRange("EdgeDistance", 0.4f..0.6f, 0.01f..1.3f)

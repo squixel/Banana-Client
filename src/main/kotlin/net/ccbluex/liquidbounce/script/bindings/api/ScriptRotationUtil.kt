@@ -94,7 +94,7 @@ object ScriptRotationUtil {
             valueGroup = RotationsValueGroup(
                 object : EventListener { },
                 movementCorrection = if (fixVelocity) MovementCorrection.SILENT else MovementCorrection.OFF
-            ), priority = Priority.NORMAL, provider = ClientModule("ScriptAPI", ModuleCategories.MISC)
+            ), priority = Priority.NORMAL, provider = ClientModule("ScriptAPI", ModuleCategories.LEGIT)
         )
     }
 

@@ -34,7 +34,7 @@ import net.minecraft.world.effect.MobEffectInstance
  *
  * Allows the player to have potion effects without actually having the potion.
  */
-object ModulePotionSpoof : ClientModule("PotionSpoof", ModuleCategories.PLAYER) {
+object ModulePotionSpoof : ClientModule("PotionSpoof", ModuleCategories.LEGIT) {
 
     private class StatusEffectValueGroup(
         val registryEntry: Holder<MobEffect>,

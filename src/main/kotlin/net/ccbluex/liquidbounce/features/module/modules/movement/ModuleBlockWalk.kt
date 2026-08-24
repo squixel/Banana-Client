@@ -32,7 +32,7 @@ import net.minecraft.world.phys.shapes.Shapes
  * Allows you to walk on non-fullblock blocks.
  */
 
-object ModuleBlockWalk : ClientModule("BlockWalk", ModuleCategories.MOVEMENT) {
+object ModuleBlockWalk : ClientModule("BlockWalk", ModuleCategories.LEGIT) {
 
     private val blocks by blocks("Blocks", blockSortedSetOf(Blocks.COBWEB, Blocks.SNOW))
 

@@ -33,7 +33,7 @@ import net.minecraft.network.protocol.game.ClientboundPlayerPositionPacket
  *
  * Allows you to fly through blocks.
  */
-object ModuleNoClip : ClientModule("NoClip", ModuleCategories.MOVEMENT) {
+object ModuleNoClip : ClientModule("NoClip", ModuleCategories.PVP) {
 
     val speed by float("Speed", 0.32f, 0.1f..0.4f)
     private val onlyInVehicle by boolean("OnlyInVehicle", false)

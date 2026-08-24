@@ -35,7 +35,7 @@ import net.minecraft.world.entity.player.Player
  * @see MixinEntity
  * @see MixinPlayer
  */
-object ModuleNoPose : ClientModule("NoPose", ModuleCategories.MOVEMENT, aliases = listOf("NoSwim", "NoCrawl")) {
+object ModuleNoPose : ClientModule("NoPose", ModuleCategories.LEGIT, aliases = listOf("NoSwim", "NoCrawl")) {
 
     val noSwim by boolean("NoSwim", false)
     val sneakHeightChoice by enumChoice("SneakHeight", SneakHeights.ONEFIFTEEN)

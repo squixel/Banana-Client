@@ -32,7 +32,7 @@ import net.minecraft.world.phys.HitResult
  *
  * Automatically breaks blocks.
  */
-object ModuleAutoBreak : ClientModule("AutoBreak", ModuleCategories.PLAYER) {
+object ModuleAutoBreak : ClientModule("AutoBreak", ModuleCategories.BASE) {
 
     @Suppress("unused")
     private val keybindIsPressedHandler = handler<KeybindIsPressedEvent> { event ->

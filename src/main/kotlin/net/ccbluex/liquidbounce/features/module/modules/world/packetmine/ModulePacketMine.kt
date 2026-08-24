@@ -66,7 +66,7 @@ import kotlin.math.max
  * @author ccetl
  */
 @Suppress("TooManyFunctions")
-object ModulePacketMine : ClientModule("PacketMine", ModuleCategories.WORLD) {
+object ModulePacketMine : ClientModule("PacketMine", ModuleCategories.BASE) {
 
     val mode = modes(
         this,

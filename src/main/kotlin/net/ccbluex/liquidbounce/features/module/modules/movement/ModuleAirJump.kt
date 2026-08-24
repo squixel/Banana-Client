@@ -27,7 +27,7 @@ import net.ccbluex.liquidbounce.features.module.ClientModule
 import net.ccbluex.liquidbounce.features.module.ModuleCategories
 import net.minecraft.world.phys.shapes.Shapes
 
-object ModuleAirJump : ClientModule("AirJump", ModuleCategories.MOVEMENT) {
+object ModuleAirJump : ClientModule("AirJump", ModuleCategories.PVP) {
 
     val mode by enumChoice("Mode", Mode.JUMP_FREELY)
 

@@ -66,7 +66,7 @@ import net.minecraft.world.phys.Vec3
  * Throw pearl to where you are looking at.
  */
 object ModuleEasyPearl :
-    ClientModule("EasyPearl", ModuleCategories.MISC, aliases = listOf("PearlHelper", "PearlAssist", "PearlTP")) {
+    ClientModule("EasyPearl", ModuleCategories.PVP, aliases = listOf("PearlHelper", "PearlAssist", "PearlTP")) {
     private val aimOffThreshold by float("AimOffThreshold", 2f, 0.5f..10f)
     private val reachableCheck by boolean("ReachableCheck", true)
     private val rotation = tree(RotationsValueGroup(this))

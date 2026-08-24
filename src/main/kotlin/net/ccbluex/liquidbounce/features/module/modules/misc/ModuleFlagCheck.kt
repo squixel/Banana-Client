@@ -47,7 +47,7 @@ import kotlin.time.Duration.Companion.seconds
  *
  * Alerts you about set backs.
  */
-object ModuleFlagCheck : ClientModule("FlagCheck", ModuleCategories.MISC, aliases = listOf("FlagDetect")) {
+object ModuleFlagCheck : ClientModule("FlagCheck", ModuleCategories.DEBUG, aliases = listOf("FlagDetect")) {
 
     private var chatMessage by boolean("ChatMessage", true)
     private var notification by boolean("Notification", false)

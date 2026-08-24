@@ -33,7 +33,7 @@ import net.minecraft.world.level.block.SlimeBlock
  *
  * Allows you to bounce higher on bouncy blocks.
  */
-object ModuleBlockBounce : ClientModule("BlockBounce", ModuleCategories.MOVEMENT) {
+object ModuleBlockBounce : ClientModule("BlockBounce", ModuleCategories.PVP) {
 
     private val motion by float("Motion", 0.42f, 0.2f..2f)
 

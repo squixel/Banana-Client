@@ -49,7 +49,7 @@ import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball
  */
 object ModuleProjectilePuncher : ClientModule(
     "Anti Fireball",
-    ModuleCategories.WORLD,
+    ModuleCategories.PVP,
 ) {
 
     private val clicker = tree(Clicker(ModuleProjectilePuncher, mc.options.keyAttack, null))

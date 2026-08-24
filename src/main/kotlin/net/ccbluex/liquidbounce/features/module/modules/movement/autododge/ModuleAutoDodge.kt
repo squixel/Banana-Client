@@ -48,7 +48,7 @@ import net.minecraft.world.entity.projectile.arrow.ThrownTrident
 import net.minecraft.world.phys.AABB
 import net.minecraft.world.phys.Vec3
 
-object ModuleAutoDodge : ClientModule("AutoDodge", ModuleCategories.COMBAT) {
+object ModuleAutoDodge : ClientModule("AutoDodge", ModuleCategories.PVP) {
     private const val MIN_PACKET_DISTANCE = 0.9
     private const val MIN_PACKET_DISTANCE_SQ = MIN_PACKET_DISTANCE * MIN_PACKET_DISTANCE
 

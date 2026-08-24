@@ -41,7 +41,7 @@ import org.lwjgl.glfw.GLFW
  *
  * @author 1zun4, sqlerrorthing
  */
-object ModuleCameraClip : ClientModule("CameraClip", ModuleCategories.RENDER) {
+object ModuleCameraClip : ClientModule("CameraClip", ModuleCategories.LEGIT) {
     private val cameraDistance = float("CameraDistance", 4f, 1f..48f)
 
     init {

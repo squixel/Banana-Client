@@ -29,7 +29,7 @@ import net.minecraft.world.phys.Vec3
  *
  * Makes your camera move smoother.
  */
-object ModuleSmoothCamera : ClientModule("SmoothCamera", ModuleCategories.RENDER) {
+object ModuleSmoothCamera : ClientModule("SmoothCamera", ModuleCategories.LEGIT) {
 
     private val enableFirstPOV by boolean("EnableFirstPOV", default = false)
     private val resetOnPerspectiveChange by boolean("ResetOnPerspectiveChange", default = true)

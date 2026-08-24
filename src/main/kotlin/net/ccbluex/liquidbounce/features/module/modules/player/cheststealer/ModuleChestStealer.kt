@@ -59,7 +59,7 @@ import kotlin.math.ceil
  * Automatically steals all items from a chest.
  */
 
-object ModuleChestStealer : ClientModule("ChestStealer", ModuleCategories.PLAYER) {
+object ModuleChestStealer : ClientModule("ChestStealer", ModuleCategories.BASE) {
 
     private val inventoryConstrains = tree(InventoryConstraints())
     private val autoClose by boolean("AutoClose", true)

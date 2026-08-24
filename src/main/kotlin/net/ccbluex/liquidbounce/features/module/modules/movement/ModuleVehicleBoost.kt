@@ -30,7 +30,7 @@ import kotlin.math.sin
  *
  * Boosts you when leaving a vehicle.
  */
-object ModuleVehicleBoost : ClientModule("VehicleBoost", ModuleCategories.MOVEMENT) {
+object ModuleVehicleBoost : ClientModule("VehicleBoost", ModuleCategories.PVP) {
 
     private var horizontalSpeed by float("HorizontalSpeed", 2f, 0.1f..10f)
     private var verticalSpeed by float("VerticalSpeed", 1f, 0.1f..5f)

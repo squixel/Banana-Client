@@ -50,7 +50,7 @@ import java.util.UUID
  *
  * Command: [CommandInvsee]
  */
-object ModuleInventoryTracker : ClientModule("InventoryTracker", ModuleCategories.WORLD) {
+object ModuleInventoryTracker : ClientModule("InventoryTracker", ModuleCategories.LEGIT) {
 
     /** Saves the non-persistent player object associated with the uuid.
      * This makes it possible to look up inventories of players which aren't in

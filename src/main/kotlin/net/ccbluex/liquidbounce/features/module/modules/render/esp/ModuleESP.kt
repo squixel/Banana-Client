@@ -42,7 +42,7 @@ import net.minecraft.world.entity.player.Player
  *
  * Allows you to see targets through walls.
  */
-object ModuleESP : ClientModule("ESP", ModuleCategories.RENDER) {
+object ModuleESP : ClientModule("ESP", ModuleCategories.VISUALS) {
 
     override val baseKey: String
         get() = "${ConfigSystem.KEY_PREFIX}.module.esp"

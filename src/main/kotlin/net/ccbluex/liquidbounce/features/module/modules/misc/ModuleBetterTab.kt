@@ -34,7 +34,7 @@ import net.minecraft.client.multiplayer.PlayerInfo
  * @since 12/28/2024
  **/
 @Suppress("MagicNumber")
-object ModuleBetterTab : ClientModule("BetterTab", ModuleCategories.RENDER) {
+object ModuleBetterTab : ClientModule("BetterTab", ModuleCategories.LEGIT) {
 
     val sorting by enumChoice("Sorting", Sorting.VANILLA)
 

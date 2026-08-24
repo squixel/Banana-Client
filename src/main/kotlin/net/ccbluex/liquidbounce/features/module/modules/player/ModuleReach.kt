@@ -30,7 +30,7 @@ import net.ccbluex.liquidbounce.utils.range.RangeValueGroup
  * @see net.ccbluex.liquidbounce.injection.mixins.minecraft.entity.MixinPlayer
  * @see net.ccbluex.liquidbounce.injection.mixins.minecraft.item.MixinAttackRange
  */
-object ModuleReach : ClientModule("Reach", ModuleCategories.PLAYER) {
+object ModuleReach : ClientModule("Reach", ModuleCategories.PVP) {
     val entity = tree(RangeValueGroup("Entity", 1f, 0f))
     val blockRangeIncrease by float("BlockRangeIncrease", 0.5f, 0f..64f)
 }

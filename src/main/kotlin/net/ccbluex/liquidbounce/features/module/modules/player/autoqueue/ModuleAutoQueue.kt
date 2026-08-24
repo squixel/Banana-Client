@@ -32,7 +32,7 @@ import net.minecraft.client.gui.screens.PauseScreen
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
 import java.util.function.BooleanSupplier
 
-object ModuleAutoQueue : ClientModule("AutoQueue", ModuleCategories.PLAYER, aliases = listOf("AutoPlay")) {
+object ModuleAutoQueue : ClientModule("AutoQueue", ModuleCategories.LEGIT, aliases = listOf("AutoPlay")) {
     val presets = choices("Presets", AutoQueueHypixelSW, arrayOf(
         AutoQueueHypixelSW,
         AutoQueueGommeDuels,

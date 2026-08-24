@@ -31,7 +31,7 @@ import net.ccbluex.liquidbounce.features.module.modules.misc.antibot.modes.Matri
 import net.minecraft.world.entity.Entity
 import net.minecraft.world.entity.player.Player
 
-object ModuleAntiBot : ClientModule("AntiBot", ModuleCategories.MISC) {
+object ModuleAntiBot : ClientModule("AntiBot", ModuleCategories.LEGIT) {
 
     val modes = choices("Mode", CustomAntiBotMode, arrayOf(
         CustomAntiBotMode,

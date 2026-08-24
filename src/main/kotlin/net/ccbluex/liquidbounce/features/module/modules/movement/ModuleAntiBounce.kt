@@ -26,4 +26,4 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * @see net.ccbluex.liquidbounce.injection.mixins.minecraft.entity.MixinEntity
  */
-object ModuleAntiBounce : ClientModule("AntiBounce", ModuleCategories.MOVEMENT)
+object ModuleAntiBounce : ClientModule("AntiBounce", ModuleCategories.LEGIT)

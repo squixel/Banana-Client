@@ -27,4 +27,4 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  * Disables the view bobbing effect.
  */
 
-object ModuleNoBob : ClientModule("NoBob", ModuleCategories.RENDER)
+object ModuleNoBob : ClientModule("NoBob", ModuleCategories.LEGIT)

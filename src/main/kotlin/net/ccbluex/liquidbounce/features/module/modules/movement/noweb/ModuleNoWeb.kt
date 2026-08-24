@@ -38,7 +38,7 @@ import net.minecraft.world.level.block.WebBlock
  *
  * Disables web slowdown.
  */
-object ModuleNoWeb : ClientModule("NoWeb", ModuleCategories.MOVEMENT) {
+object ModuleNoWeb : ClientModule("NoWeb", ModuleCategories.PVP) {
 
     val modes = choices(
         "Mode", NoWebAir, arrayOf(

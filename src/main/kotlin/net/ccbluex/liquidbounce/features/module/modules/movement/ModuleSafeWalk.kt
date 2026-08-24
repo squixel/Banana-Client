@@ -49,7 +49,7 @@ import kotlin.math.min
  *
  * Prevents you from falling down as if you were sneaking.
  */
-object ModuleSafeWalk : ClientModule("SafeWalk", ModuleCategories.MOVEMENT) {
+object ModuleSafeWalk : ClientModule("SafeWalk", ModuleCategories.LEGIT) {
 
     @Suppress("UnusedPrivateProperty")
     private val modes = choices("Mode", 1, ::safeWalkChoices) // Default safe mode

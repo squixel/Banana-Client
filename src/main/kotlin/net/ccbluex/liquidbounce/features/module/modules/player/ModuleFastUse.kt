@@ -50,7 +50,7 @@ import net.minecraft.world.item.Items
  * Allows you to use items faster on legacy servers.
  */
 
-object ModuleFastUse : ClientModule("FastUse", ModuleCategories.PLAYER, aliases = listOf("FastEat")) {
+object ModuleFastUse : ClientModule("FastUse", ModuleCategories.LEGIT, aliases = listOf("FastEat")) {
 
     private val modes = choices("Mode", Immediate, arrayOf(Immediate, ItemUseTime, Crossbow)).apply { tagBy(this) }
 

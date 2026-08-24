@@ -43,7 +43,7 @@ import kotlin.math.abs
  *
  * Show health changes of entities
  */
-object ModuleDamageParticles : ClientModule("DamageParticles", ModuleCategories.RENDER) {
+object ModuleDamageParticles : ClientModule("DamageParticles", ModuleCategories.VISUALS) {
 
     private val ttl by float("TimeToLive", 3F, 0.5F..5.0F, "s")
     private val scale by float("Scale", 2F, 0.25F..4F)

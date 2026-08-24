@@ -40,7 +40,7 @@ import net.minecraft.world.level.block.Blocks
  * Allows you to step down blocks faster.
  */
 
-object ModuleReverseStep : ClientModule("ReverseStep", ModuleCategories.MOVEMENT) {
+object ModuleReverseStep : ClientModule("ReverseStep", ModuleCategories.PVP) {
 
     private var modes = choices("Mode", Instant, arrayOf(Instant, Strict, Accelerator)).apply { tagBy(this) }
     private val maximumFallDistance by float("MaximumFallDistance", 1f, 1f..50f)

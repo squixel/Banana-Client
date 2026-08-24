@@ -40,7 +40,7 @@ import java.util.concurrent.ConcurrentHashMap
  * Shows you from which player a tamable entity or projectile belongs to.
  */
 
-object ModuleMobOwners : ClientModule("MobOwners", ModuleCategories.RENDER) {
+object ModuleMobOwners : ClientModule("MobOwners", ModuleCategories.LEGIT) {
 
     private val projectiles by boolean("Projectiles", false)
 

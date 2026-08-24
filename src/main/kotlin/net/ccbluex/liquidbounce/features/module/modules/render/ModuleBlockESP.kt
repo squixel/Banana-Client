@@ -58,7 +58,7 @@ import java.util.concurrent.ConcurrentSkipListSet
  * Allows you to see selected blocks through walls.
  */
 
-object ModuleBlockESP : ClientModule("BlockESP", ModuleCategories.RENDER) {
+object ModuleBlockESP : ClientModule("BlockESP", ModuleCategories.VISUALS) {
 
     private val modes = choices("Mode", 0) {
         arrayOf(

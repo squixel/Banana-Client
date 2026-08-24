@@ -30,7 +30,7 @@ import net.ccbluex.liquidbounce.utils.entity.moving
  *
  * Automatically jumps at the very edge of a block.
  */
-object ModuleParkour : ClientModule("Parkour", ModuleCategories.MOVEMENT) {
+object ModuleParkour : ClientModule("Parkour", ModuleCategories.LEGIT) {
 
     @Suppress("unused")
     private val simulatedTickHandler = handler<MovementInputEvent> { event ->

@@ -27,4 +27,4 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  * Removes the delay between jumps.
  */
 
-object ModuleNoJumpDelay : ClientModule("NoJumpDelay", ModuleCategories.MOVEMENT)
+object ModuleNoJumpDelay : ClientModule("NoJumpDelay", ModuleCategories.LEGIT)

@@ -51,7 +51,7 @@ import net.minecraft.stats.Stats
  * Allows you to step up blocks.
  */
 
-object ModuleStep : ClientModule("Step", ModuleCategories.MOVEMENT) {
+object ModuleStep : ClientModule("Step", ModuleCategories.PVP) {
 
     private val modes = choices("Mode", Instant, arrayOf(
         Instant,

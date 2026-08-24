@@ -38,7 +38,7 @@ import net.minecraft.core.component.DataComponents
 import net.minecraft.world.inventory.Slot
 import net.minecraft.world.item.ItemStack
 
-object ModuleBetterInventory : ClientModule("BetterInventory", ModuleCategories.RENDER) {
+object ModuleBetterInventory : ClientModule("BetterInventory", ModuleCategories.LEGIT) {
 
     private object HighlightClicked : ToggleableValueGroup(this, "HighlightClicked", enabled = true) {
         val mode = modes(this, "Mode", 0) {

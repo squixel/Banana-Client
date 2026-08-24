@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.utils.kotlin.EventPriorityConvention.CRITICAL_MO
  *
  * Automatically makes you walk.
  */
-object ModuleAutoWalk : ClientModule("AutoWalk", ModuleCategories.PLAYER) {
+object ModuleAutoWalk : ClientModule("AutoWalk", ModuleCategories.BASE) {
 
     @Suppress("unused")
     private val moveInputHandler = handler<MovementInputEvent>(priority = CRITICAL_MODIFICATION) { event ->

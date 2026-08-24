@@ -62,7 +62,7 @@ import kotlin.math.atan2
  *
  * Shows the direction of rendered entities on GUI.
  */
-object ModuleRadar : ClientModule("Radar", ModuleCategories.RENDER, aliases = listOf("PointerESP")) {
+object ModuleRadar : ClientModule("Radar", ModuleCategories.VISUALS, aliases = listOf("PointerESP")) {
 
     private val tiltModes = choices("Tilt", 0) {
         arrayOf(TiltMode.Static, TiltMode.ByPitch)

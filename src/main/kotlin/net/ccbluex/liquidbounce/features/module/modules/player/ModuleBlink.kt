@@ -50,7 +50,7 @@ import java.util.UUID
  * Suspends packets before they are sent to/received from the server.
  */
 
-object ModuleBlink : ClientModule("Blink", ModuleCategories.PLAYER) {
+object ModuleBlink : ClientModule("Blink", ModuleCategories.PVP) {
 
     private val directions by multiEnumChoice("Directions", TransferOrigin.OUTGOING, canBeNone = false)
 

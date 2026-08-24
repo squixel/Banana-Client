@@ -28,7 +28,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Automatically sneaks and unsneaks.
  */
-object ModuleTwerk : ClientModule("Twerk", ModuleCategories.FUN) {
+object ModuleTwerk : ClientModule("Twerk", ModuleCategories.LEGIT) {
 
     /**
      * How long each sneak / normal period is.

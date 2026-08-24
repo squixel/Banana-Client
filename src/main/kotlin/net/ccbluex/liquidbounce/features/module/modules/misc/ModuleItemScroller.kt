@@ -43,7 +43,7 @@ fun interface ClickAction {
  *
  * @author sqlerrorthing
  */
-object ModuleItemScroller : ClientModule("ItemScroller", ModuleCategories.MISC) {
+object ModuleItemScroller : ClientModule("ItemScroller", ModuleCategories.LEGIT) {
     @JvmStatic
     val clickMode by enumChoice("ClickMode", ClickMode.QUICK_MOVE)
 

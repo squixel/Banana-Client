@@ -66,7 +66,7 @@ import kotlin.math.sin
  *
  * Handles strafing around a locked target.
  */
-object ModuleTargetStrafe : ClientModule("TargetStrafe", ModuleCategories.MOVEMENT) {
+object ModuleTargetStrafe : ClientModule("TargetStrafe", ModuleCategories.PVP) {
 
     private data class StrafePlan(
         val target: LivingEntity,

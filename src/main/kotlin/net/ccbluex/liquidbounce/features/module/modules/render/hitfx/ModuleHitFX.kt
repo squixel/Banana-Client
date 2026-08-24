@@ -31,7 +31,7 @@ import net.minecraft.sounds.SoundSource
 import net.minecraft.world.entity.LivingEntity
 import net.minecraft.world.level.block.Blocks
 
-object ModuleHitFX : ClientModule("HitFX", ModuleCategories.RENDER) {
+object ModuleHitFX : ClientModule("HitFX", ModuleCategories.LEGIT) {
 
     init {
         HitFXRegistry.registerAll()

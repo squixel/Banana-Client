@@ -48,7 +48,7 @@ import net.minecraft.util.ARGB
  *
  * @author ccetl
  */
-object ModuleItemChams : ClientModule("ItemChams", ModuleCategories.RENDER) {
+object ModuleItemChams : ClientModule("ItemChams", ModuleCategories.VISUALS) {
 
     object Lightmap : ToggleableValueGroup(this, "Lightmap", true) {
         private val blendColor by color("BlendColor", Color4b(0, 64, 255, 186)).markDirtyOnChanged()

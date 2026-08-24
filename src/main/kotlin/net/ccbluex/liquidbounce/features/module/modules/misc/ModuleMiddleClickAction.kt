@@ -44,7 +44,7 @@ import net.minecraft.world.item.Items
  */
 object ModuleMiddleClickAction : ClientModule(
     "MiddleClickAction",
-    ModuleCategories.MISC,
+    ModuleCategories.LEGIT,
     aliases = listOf("FriendClicker", "MiddleClickPearl")
 ) {
 

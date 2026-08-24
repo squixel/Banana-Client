@@ -37,7 +37,7 @@ import net.minecraft.client.gui.Gui
 import net.minecraft.network.chat.Component
 
 object ModuleBetterTitle : ClientModule(
-    "BetterTitle", ModuleCategories.RENDER, aliases = listOf("BetterSubtitle")
+    "BetterTitle", ModuleCategories.LEGIT, aliases = listOf("BetterSubtitle")
 ) {
     init {
         tree(AutoTranslate)

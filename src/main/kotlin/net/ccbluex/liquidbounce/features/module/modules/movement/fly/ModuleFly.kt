@@ -58,7 +58,7 @@ import net.minecraft.network.protocol.game.ClientboundPlayerPositionPacket
  * Allows you to fly.
  */
 
-object ModuleFly : ClientModule("Fly", ModuleCategories.MOVEMENT, aliases = listOf("Glide", "Jetpack")) {
+object ModuleFly : ClientModule("Fly", ModuleCategories.PVP, aliases = listOf("Glide", "Jetpack")) {
 
     internal val modes = choices(
         "Mode", FlyVanilla, arrayOf(

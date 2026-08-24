@@ -60,7 +60,7 @@ import net.minecraft.world.phys.AABB
  * Allows you to see dropped items through walls.
  */
 
-object ModuleItemESP : ClientModule("ItemESP", ModuleCategories.RENDER) {
+object ModuleItemESP : ClientModule("ItemESP", ModuleCategories.VISUALS) {
 
     override val baseKey: String
         get() = "${ConfigSystem.KEY_PREFIX}.module.itemEsp"

@@ -124,7 +124,7 @@ class ValueGroupSerializer(
             /**
              * Do not include modules that are heavily user-personalised
              */
-            if (value.category == ModuleCategories.RENDER || value.category == ModuleCategories.FUN) {
+            if (value.category == ModuleCategories.VISUALS) {
                 return false
             }
         }

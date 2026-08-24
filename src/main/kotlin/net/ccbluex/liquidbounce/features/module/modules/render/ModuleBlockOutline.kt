@@ -50,7 +50,7 @@ import net.minecraft.world.phys.shapes.CollisionContext
  *
  * @see MixinLevelRenderer.cancelBlockOutline
  */
-object ModuleBlockOutline : ClientModule("BlockOutline", ModuleCategories.RENDER, aliases = listOf("BlockOverlay")) {
+object ModuleBlockOutline : ClientModule("BlockOutline", ModuleCategories.LEGIT, aliases = listOf("BlockOverlay")) {
 
     private val sideOnly by boolean("SideOnly", true)
     private val color by color("Color", Color4b(68, 117, 255, 70))

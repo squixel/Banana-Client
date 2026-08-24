@@ -41,7 +41,7 @@ import net.ccbluex.liquidbounce.utils.client.chat
  */
 object ModuleAutoAccount : ClientModule(
     "AutoAccount",
-    ModuleCategories.MISC,
+    ModuleCategories.LEGIT,
     aliases = listOf("AutoLogin", "AutoRegister")
 ) {
 

@@ -43,7 +43,7 @@ import net.minecraft.world.phys.AABB
  * Allows you to see server-sided rotations.
  */
 
-object ModuleRotations : ClientModule("Rotations", ModuleCategories.RENDER) {
+object ModuleRotations : ClientModule("Rotations", ModuleCategories.LEGIT) {
 
     /**
      * Body part to modify the rotation of.

@@ -45,7 +45,7 @@ import net.minecraft.core.BlockPos
 import net.minecraft.world.item.BlockItem
 import net.minecraft.world.level.block.BedBlock
 
-object ModuleBedDefender : ClientModule("BedDefender", category = ModuleCategories.WORLD) {
+object ModuleBedDefender : ClientModule("BedDefender", category = ModuleCategories.PVP) {
 
     private val maxLayers by int("MaxLayers", 1, 1..5)
     private val allowChests by boolean("AllowChests", false)

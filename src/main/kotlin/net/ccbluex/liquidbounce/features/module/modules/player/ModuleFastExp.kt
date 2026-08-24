@@ -53,7 +53,7 @@ import net.minecraft.world.item.enchantment.Enchantments
  */
 object ModuleFastExp : ClientModule(
     "FastExp",
-    ModuleCategories.PLAYER,
+    ModuleCategories.PVP,
     bindAction = InputBind.BindAction.HOLD,
     disableOnQuit = true
 ) {

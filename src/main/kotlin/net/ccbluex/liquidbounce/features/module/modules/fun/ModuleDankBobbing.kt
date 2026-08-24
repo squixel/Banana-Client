@@ -26,7 +26,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Adds more bobbing effect.
  */
-object ModuleDankBobbing : ClientModule("DankBobbing", ModuleCategories.FUN) {
+object ModuleDankBobbing : ClientModule("DankBobbing", ModuleCategories.LEGIT) {
 
     val motion by float("Motion", 5f, 1f..50f)
 

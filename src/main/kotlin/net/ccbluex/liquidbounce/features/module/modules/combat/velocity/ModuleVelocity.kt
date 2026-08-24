@@ -24,7 +24,7 @@ import net.ccbluex.liquidbounce.features.module.modules.combat.velocity.mode.Vel
 import net.ccbluex.liquidbounce.features.module.modules.combat.velocity.mode.VelocityMode
 
 object ModuleVelocity : ClientModule(
-    "Jump Reset", ModuleCategories.COMBAT, aliases = listOf("AntiKnockBack", "Velocity")
+    "Jump Reset", ModuleCategories.PVP, aliases = listOf("AntiKnockBack", "Velocity")
 ) {
 
     internal val modes = choices(

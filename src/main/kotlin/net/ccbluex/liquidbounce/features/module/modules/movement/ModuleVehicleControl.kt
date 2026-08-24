@@ -42,7 +42,7 @@ import net.ccbluex.liquidbounce.utils.movement.DirectionalInput
  *
  * Move with your vehicle however you want.
  */
-object ModuleVehicleControl : ClientModule("VehicleControl", ModuleCategories.MOVEMENT, aliases = listOf("BoatFly")) {
+object ModuleVehicleControl : ClientModule("VehicleControl", ModuleCategories.PVP, aliases = listOf("BoatFly")) {
 
     private object BaseSpeed : ValueGroup("BaseSpeed") {
         val horizontalSpeed by float("Horizontal", 0.5f, 0.1f..10f)

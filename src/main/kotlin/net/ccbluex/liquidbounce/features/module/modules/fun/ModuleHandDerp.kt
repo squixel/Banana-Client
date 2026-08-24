@@ -37,7 +37,7 @@ import net.minecraft.server.level.ClientInformation
  *
  * Switches your main hand.
  */
-object ModuleHandDerp : ClientModule("HandDerp", ModuleCategories.FUN) {
+object ModuleHandDerp : ClientModule("HandDerp", ModuleCategories.LEGIT) {
 
 
     private val silent by boolean("Silent", false)

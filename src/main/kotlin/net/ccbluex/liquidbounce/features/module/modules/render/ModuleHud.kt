@@ -52,7 +52,7 @@ import net.minecraft.client.gui.screens.Screen
  * The client in-game dashboard.
  */
 
-object ModuleHud : ClientModule("HUD", ModuleCategories.RENDER, state = true, hide = true) {
+object ModuleHud : ClientModule("HUD", ModuleCategories.LEGIT, state = true, hide = true) {
 
     override val running
         get() = this.enabled && !isDestructed

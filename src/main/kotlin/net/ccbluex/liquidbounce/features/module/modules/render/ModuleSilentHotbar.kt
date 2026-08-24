@@ -30,6 +30,6 @@ import net.ccbluex.liquidbounce.utils.client.SilentHotbar
  *
  * Handled in [MixinItemInHandRenderer].
  */
-object ModuleSilentHotbar : ClientModule("SilentHotbar", ModuleCategories.RENDER) {
+object ModuleSilentHotbar : ClientModule("SilentHotbar", ModuleCategories.LEGIT) {
     val noCooldownProgress by boolean("NoCooldownProgress", true)
 }

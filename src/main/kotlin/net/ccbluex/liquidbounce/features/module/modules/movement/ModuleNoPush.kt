@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Disables pushing from other players and some other situations where someone/something can push.
  */
-object ModuleNoPush : ClientModule("NoPush", ModuleCategories.MOVEMENT) {
+object ModuleNoPush : ClientModule("NoPush", ModuleCategories.LEGIT) {
     private val noPushBy = multiEnumChoice("PushBy",
         NoPushBy.ENTITIES,
         NoPushBy.LIQUIDS

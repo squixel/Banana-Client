@@ -30,7 +30,7 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
 /**
  * Automatically goes into F5 mode when opening the inventory
  */
-object ModuleAutoF5 : ClientModule("AutoF5", ModuleCategories.RENDER) {
+object ModuleAutoF5 : ClientModule("AutoF5", ModuleCategories.LEGIT) {
 
     private val checkScreenHandlerType = tree(CheckScreenHandlerTypeValueGroup(this))
     private val checkScreenTitle = tree(CheckScreenTitleValueGroup(this))

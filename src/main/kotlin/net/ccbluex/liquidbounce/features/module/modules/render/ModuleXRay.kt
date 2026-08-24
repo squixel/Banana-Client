@@ -121,7 +121,7 @@ import net.minecraft.world.phys.shapes.Shapes
  *
  * Command: [CommandXRay]
  */
-object ModuleXRay : ClientModule("XRay", ModuleCategories.RENDER) {
+object ModuleXRay : ClientModule("XRay", ModuleCategories.VISUALS) {
 
     // Lighting of blocks through walls
     val fullBright by boolean("FullBright", true)

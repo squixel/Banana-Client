@@ -58,7 +58,7 @@ import kotlin.math.max
  *
  * @author sqlerrorthing
  */
-object ModuleParticles : ClientModule("Particles", category = ModuleCategories.RENDER) {
+object ModuleParticles : ClientModule("Particles", category = ModuleCategories.LEGIT) {
 
     private val particleSize by float("Size", 1f, 0.5f..2f)
     private val count by intRange("Count", 2..10, 2..30, "particles")

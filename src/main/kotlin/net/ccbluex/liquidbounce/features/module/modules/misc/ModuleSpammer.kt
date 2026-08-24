@@ -47,7 +47,7 @@ import kotlin.time.Duration.Companion.seconds
  *
  * Spams the chat with a given message.
  */
-object ModuleSpammer : ClientModule("Spammer", ModuleCategories.MISC, disableOnQuit = true) {
+object ModuleSpammer : ClientModule("Spammer", ModuleCategories.PVP, disableOnQuit = true) {
 
     init {
         doNotIncludeAlways()

@@ -47,7 +47,7 @@ import net.minecraft.network.protocol.game.ServerboundPlayerInputPacket
  *
  * Automatically sneaks all the time.
  */
-object ModuleSneak : ClientModule("Sneak", ModuleCategories.MOVEMENT) {
+object ModuleSneak : ClientModule("Sneak", ModuleCategories.LEGIT) {
 
     private val modes = choices("Mode", Vanilla, arrayOf(Legit, Vanilla, Switch)).apply { tagBy(this) }
     private val notDuringMove by boolean("NotDuringMove", false)

@@ -26,6 +26,6 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Stops the levitation and slow falling effect.
  */
-object ModuleAntiLevitation : ClientModule("AntiLevitation", ModuleCategories.MOVEMENT) {
+object ModuleAntiLevitation : ClientModule("AntiLevitation", ModuleCategories.LEGIT) {
     // @see net/ccbluex/liquidbounce/injection/mixins/minecraft/entity/MixinLivingEntity hookTravelStatusEffect
 }

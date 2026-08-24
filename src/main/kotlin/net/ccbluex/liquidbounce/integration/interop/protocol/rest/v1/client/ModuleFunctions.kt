@@ -103,7 +103,7 @@ private fun Routing.postPanic() = post("/panic") { withContext(Dispatchers.Minec
     AutoConfig.withLoading {
         runCatching {
             for (module in ModuleManager) {
-                if (module.category == ModuleCategories.RENDER) {
+                if (module.category == ModuleCategories.VISUALS) {
                     continue
                 }
 

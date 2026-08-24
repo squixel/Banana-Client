@@ -43,7 +43,7 @@ import net.minecraft.network.chat.ClickEvent
 import net.minecraft.network.chat.HoverEvent
 import java.time.LocalDateTime
 
-object ModuleDebugRecorder : ClientModule("DebugRecorder", ModuleCategories.MISC, disableOnQuit = true) {
+object ModuleDebugRecorder : ClientModule("DebugRecorder", ModuleCategories.DEBUG, disableOnQuit = true) {
 
     init {
         // [Debug Recorder] is usually used by developers and testers and is not needed in the auto config.

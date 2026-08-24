@@ -38,7 +38,7 @@ import net.ccbluex.liquidbounce.utils.combat.CombatManager
 
 object ModuleAutoBuff : ClientModule(
     name = "AutoBuff",
-    category = ModuleCategories.PLAYER,
+    category = ModuleCategories.PVP,
     aliases = listOf("AutoPot", "AutoGapple", "AutoSoup")
 ) {
 

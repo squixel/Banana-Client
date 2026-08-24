@@ -47,7 +47,7 @@ import net.minecraft.world.item.Items
  *
  * @author ccetl
  */
-object ModuleReplenish : ClientModule("Replenish", ModuleCategories.PLAYER, aliases = listOf("Refill")) {
+object ModuleReplenish : ClientModule("Replenish", ModuleCategories.PVP, aliases = listOf("Refill")) {
     private val constraints = tree(PlayerInventoryConstraints())
     private val itemThreshold by int("ItemThreshold", 5, 0..63)
     private val delay by int("Delay", 40, 0..1000, "ms")

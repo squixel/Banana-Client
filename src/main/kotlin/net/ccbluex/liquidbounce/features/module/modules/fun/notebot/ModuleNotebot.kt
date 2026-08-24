@@ -55,7 +55,7 @@ import net.minecraft.world.level.block.state.properties.NoteBlockInstrument
  *
  * @author ccetl
  */
-object ModuleNotebot : ClientModule("Notebot", ModuleCategories.FUN, disableOnQuit = true) {
+object ModuleNotebot : ClientModule("Notebot", ModuleCategories.LEGIT, disableOnQuit = true) {
 
     // LWJGL native bug (windows)
     private val song = file("Song") // , supportedExtensions = setOf("nbs")

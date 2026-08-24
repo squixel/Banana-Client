@@ -80,7 +80,7 @@ private const val RAY_RENDER_LENGTH = 2048.0
 @Suppress("TooManyFunctions")
 object ModuleStrongholdFinder : ClientModule(
     "StrongholdFinder",
-    ModuleCategories.WORLD,
+    ModuleCategories.LEGIT,
     aliases = listOf("Triangulation")
 ) {
 

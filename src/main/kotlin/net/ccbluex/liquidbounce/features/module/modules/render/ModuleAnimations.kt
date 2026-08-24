@@ -42,7 +42,7 @@ import net.minecraft.world.entity.HumanoidArm
  * If they are not willing to contribute, please do not add the animation to this module.
  */
 @Suppress("MagicNumber")
-object ModuleAnimations : ClientModule("Animations", ModuleCategories.RENDER, aliases = listOf("ViewModel")) {
+object ModuleAnimations : ClientModule("Animations", ModuleCategories.LEGIT, aliases = listOf("ViewModel")) {
 
     init {
         tree(MainHand)

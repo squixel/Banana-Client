@@ -49,7 +49,7 @@ private const val DEFAULT_CACHE_SIZE = 512
  * Changes players names clientside.
  */
 
-object ModuleNameProtect : ClientModule("NameProtect", ModuleCategories.MISC) {
+object ModuleNameProtect : ClientModule("NameProtect", ModuleCategories.LEGIT) {
 
     private val replacement by text("Replacement", "You")
 

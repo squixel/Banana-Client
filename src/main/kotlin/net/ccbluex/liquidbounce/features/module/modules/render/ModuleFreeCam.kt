@@ -68,7 +68,7 @@ import kotlin.math.abs
  *
  * Allows you to move out of your body.
  */
-object ModuleFreeCam : ClientModule("FreeCam", ModuleCategories.RENDER, disableOnQuit = true) {
+object ModuleFreeCam : ClientModule("FreeCam", ModuleCategories.BASE, disableOnQuit = true) {
 
     private val speed by float("Speed", 1f, 0.1f..2f)
 

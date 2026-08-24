@@ -43,7 +43,7 @@ import net.minecraft.world.item.Items
  **/
 object ModuleElytraSwap : ClientModule(
     "ElytraSwap",
-    ModuleCategories.PLAYER,
+    ModuleCategories.LEGIT,
     aliases = listOf("ChestSwap"),
     disableOnQuit = true
 ) {

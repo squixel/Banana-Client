@@ -51,7 +51,7 @@ import net.minecraft.world.item.Items
  * Makes it easier to eat
  */
 
-object ModuleSmartEat : ClientModule("SmartEat", ModuleCategories.PLAYER) {
+object ModuleSmartEat : ClientModule("SmartEat", ModuleCategories.PVP) {
 
     private val HOTBAR_OFFHAND_LEFT_TEXTURE = Identifier.parse("hud/hotbar_offhand_left")
 

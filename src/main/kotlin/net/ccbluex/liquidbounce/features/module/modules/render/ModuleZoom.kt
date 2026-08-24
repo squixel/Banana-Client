@@ -38,7 +38,7 @@ import kotlin.math.round
  *
  * The mouse is slowed down with the help of mixins in [MixinMouseHandler].
  */
-object ModuleZoom : ClientModule("Zoom", ModuleCategories.RENDER, bindAction = InputBind.BindAction.HOLD) {
+object ModuleZoom : ClientModule("Zoom", ModuleCategories.LEGIT, bindAction = InputBind.BindAction.HOLD) {
 
     val zoom by int("Zoom", 30, 10..150)
 

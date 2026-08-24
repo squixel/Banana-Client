@@ -37,7 +37,7 @@ import net.minecraft.client.gui.screens.ConnectScreen
 
 object ModuleAutoConfig : ClientModule(
     "AutoConfig",
-    ModuleCategories.MISC,
+    ModuleCategories.LEGIT,
     state = true,
     aliases = listOf("AutoSettings")
 ) {

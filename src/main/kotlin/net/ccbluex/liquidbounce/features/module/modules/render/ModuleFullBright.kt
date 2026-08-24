@@ -32,7 +32,7 @@ import net.minecraft.world.effect.MobEffects
  *
  * Allows you to see in the dark.
  */
-object ModuleFullBright : ClientModule("FullBright", ModuleCategories.RENDER) {
+object ModuleFullBright : ClientModule("FullBright", ModuleCategories.LEGIT) {
 
     private val modes = choices(
         "Mode", FullBrightGamma, arrayOf(

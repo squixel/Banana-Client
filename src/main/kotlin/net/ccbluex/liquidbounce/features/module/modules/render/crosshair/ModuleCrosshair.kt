@@ -24,7 +24,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
 import net.ccbluex.liquidbounce.features.module.modules.render.crosshair.modes.CrosshairCircle
 import net.ccbluex.liquidbounce.features.module.modules.render.crosshair.modes.CrosshairCS2
 
-object ModuleCrosshair : ClientModule("Crosshair", ModuleCategories.RENDER) {
+object ModuleCrosshair : ClientModule("Crosshair", ModuleCategories.LEGIT) {
     val modes =
         choices("Mode", 0) {
             arrayOf(

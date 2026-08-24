@@ -40,7 +40,7 @@ import java.util.function.Predicate
  *
  * Prevents KillAura from attacking teammates.
  */
-object ModuleTeams : ClientModule("Teams", ModuleCategories.MISC) {
+object ModuleTeams : ClientModule("Teams", ModuleCategories.LEGIT) {
 
     private val matches by multiEnumChoice(
         "Matches",

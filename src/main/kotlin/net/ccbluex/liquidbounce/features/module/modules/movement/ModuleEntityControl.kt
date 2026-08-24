@@ -27,7 +27,7 @@ import net.ccbluex.liquidbounce.features.module.ModuleCategories
  *
  * Control rideable entities without a saddle
  */
-object ModuleEntityControl : ClientModule("EntityControl", ModuleCategories.MOVEMENT) {
+object ModuleEntityControl : ClientModule("EntityControl", ModuleCategories.PVP) {
     private val enforce by multiEnumChoice("Enforce", Enforce.entries)
 
     @JvmStatic

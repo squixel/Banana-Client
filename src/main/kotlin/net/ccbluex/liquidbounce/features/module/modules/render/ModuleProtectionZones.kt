@@ -52,7 +52,7 @@ import kotlin.math.roundToInt
  *
  * Allows you to see areas protected by protection blocks and suggests optimal placement spots.
  */
-object ModuleProtectionZones : ClientModule("ProtectionZones", ModuleCategories.RENDER) {
+object ModuleProtectionZones : ClientModule("ProtectionZones", ModuleCategories.VISUALS) {
 
     private val DEFAULT_ZONE_FILL = Color4b(0, 255, 0, 51)
     private val DEFAULT_ZONE_OUTLINE = Color4b(0, 255, 0, 255)

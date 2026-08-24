@@ -36,7 +36,7 @@ import net.minecraft.world.phys.BlockHitResult
  *
  * Allows to use items without interacting with blocks.
  */
-object ModuleNoBlockInteract : ClientModule("NoBlockInteract", ModuleCategories.PLAYER) {
+object ModuleNoBlockInteract : ClientModule("NoBlockInteract", ModuleCategories.LEGIT) {
 
     private var sneaking = false
     private var interacting = false

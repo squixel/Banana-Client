@@ -54,7 +54,7 @@ import net.minecraft.world.level.block.Blocks
 import org.joml.Vector2f
 import java.util.function.Predicate
 
-object ModuleBedPlates : ClientModule("BedPlates", ModuleCategories.RENDER), BedBlockTracker.Subscriber {
+object ModuleBedPlates : ClientModule("BedPlates", ModuleCategories.VISUALS), BedBlockTracker.Subscriber {
     private val ROMAN_NUMERALS = arrayOf("", "I", "II", "III", "IV", "V", "VI", "VII", "VIII")
 
     private val backgroundColor by color("BackgroundColor", Color4b.DEFAULT_BG_COLOR)

@@ -47,7 +47,7 @@ import kotlin.math.max
  */
 object ModuleAnchor : ClientModule(
     "Anchor",
-    ModuleCategories.MOVEMENT,
+    ModuleCategories.PVP,
     bindAction = InputBind.BindAction.HOLD,
     disableOnQuit = true
 ), HoleManagerSubscriber {

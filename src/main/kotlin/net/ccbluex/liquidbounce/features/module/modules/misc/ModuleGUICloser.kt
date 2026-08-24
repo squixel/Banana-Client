@@ -38,7 +38,7 @@ import java.util.function.BiPredicate
  */
 object ModuleGUICloser : ClientModule(
     "GUICloser",
-    ModuleCategories.MISC,
+    ModuleCategories.LEGIT,
     aliases = listOf("AutoClose", "ContainerCloser")
 ) {
 

@@ -31,7 +31,7 @@ import net.minecraft.world.item.Items
  * Protects you from potentially annoying screen effects that block your view.
  */
 @Suppress("MagicNumber")
-object ModuleAntiBlind : ClientModule("AntiBlind", ModuleCategories.RENDER, aliases = listOf("NoRender")) {
+object ModuleAntiBlind : ClientModule("AntiBlind", ModuleCategories.LEGIT, aliases = listOf("NoRender")) {
     /**
      * @see Items.CARVED_PUMPKIN
      * @see Gui.renderCameraOverlays

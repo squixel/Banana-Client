@@ -45,7 +45,7 @@ import net.minecraft.world.level.block.WebBlock
  *
  * Automatically crits every time you attack someone.
  */
-object ModuleCriticals : ClientModule("Auto Crit", ModuleCategories.COMBAT) {
+object ModuleCriticals : ClientModule("Auto Crit", ModuleCategories.PVP) {
 
     val modes = choices("Mode", 0) {
         arrayOf<Mode>(CriticalsJump)

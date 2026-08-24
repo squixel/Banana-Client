@@ -49,7 +49,7 @@ import java.util.function.BooleanSupplier
  *
  * Protects you from taking fall damage.
  */
-object ModuleNoFall : ClientModule("NoFall", ModuleCategories.PLAYER) {
+object ModuleNoFall : ClientModule("NoFall", ModuleCategories.PVP) {
     internal val modes = choices(
         "Mode", NoFallSpoofGround, arrayOf(
             NoFallSpoofGround,

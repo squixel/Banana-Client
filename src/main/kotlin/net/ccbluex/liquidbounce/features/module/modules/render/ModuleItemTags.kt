@@ -60,7 +60,7 @@ import org.joml.Vector2f
  *
  * Show the names and quantities of items in several boxes.
  */
-object ModuleItemTags : ClientModule("ItemTags", ModuleCategories.RENDER) {
+object ModuleItemTags : ClientModule("ItemTags", ModuleCategories.VISUALS) {
 
     private val filter by enumChoice("Filter", Filter.BLACKLIST)
     private val items by items("Items", itemSortedSetOf())

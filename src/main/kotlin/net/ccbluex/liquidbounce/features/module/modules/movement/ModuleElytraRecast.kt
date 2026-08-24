@@ -33,7 +33,7 @@ import net.minecraft.world.item.Items
  *
  * @author Pivo1lovv
  */
-object ModuleElytraRecast : ClientModule("ElytraRecast", ModuleCategories.MOVEMENT) {
+object ModuleElytraRecast : ClientModule("ElytraRecast", ModuleCategories.PVP) {
 
     private val shouldRecast: Boolean
         get() {

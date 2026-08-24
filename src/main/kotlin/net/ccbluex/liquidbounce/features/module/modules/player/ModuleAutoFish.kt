@@ -44,7 +44,7 @@ import net.minecraft.world.item.FishingRodItem
  * Automatically catches fish when using a rod.
  */
 
-object ModuleAutoFish : ClientModule("AutoFish", ModuleCategories.PLAYER) {
+object ModuleAutoFish : ClientModule("AutoFish", ModuleCategories.BASE) {
 
     private val reelDelay by intRange("ReelDelay", 5..8, 0..20, "ticks")
 

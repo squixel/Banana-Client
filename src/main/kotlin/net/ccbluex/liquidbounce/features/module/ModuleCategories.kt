@@ -25,28 +25,19 @@ object ModuleCategories {
     private val registry = TreeMap<String, ModuleCategory>(String.CASE_INSENSITIVE_ORDER)
 
     @JvmField
-    val COMBAT = register(ModuleCategory("Combat"))
+    val LEGIT = register(ModuleCategory("Legit"))
 
     @JvmField
-    val PLAYER = register(ModuleCategory("Player"))
+    val PVP = register(ModuleCategory("PVP"))
 
     @JvmField
-    val MOVEMENT = register(ModuleCategory("Movement"))
+    val BASE = register(ModuleCategory("Base"))
 
     @JvmField
-    val RENDER = register(ModuleCategory("Render"))
+    val VISUALS = register(ModuleCategory("Visuals"))
 
     @JvmField
-    val WORLD = register(ModuleCategory("World"))
-
-    @JvmField
-    val MISC = register(ModuleCategory("Misc"))
-
-    @JvmField
-    val EXPLOIT = register(ModuleCategory("Exploit"))
-
-    @JvmField
-    val FUN = register(ModuleCategory("Fun"))
+    val DEBUG = register(ModuleCategory("Debug"))
 
     @JvmStatic
     val entries: Collection<ModuleCategory> get() = registry.sequencedValues()

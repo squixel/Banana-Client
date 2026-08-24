@@ -30,7 +30,7 @@ import net.minecraft.network.protocol.game.ClientboundBlockUpdatePacket
 import net.minecraft.network.protocol.game.ClientboundSectionBlocksUpdatePacket
 import net.minecraft.world.entity.item.FallingBlockEntity
 
-object ModuleProphuntESP : ClientModule("ProphuntESP", ModuleCategories.RENDER,
+object ModuleProphuntESP : ClientModule("ProphuntESP", ModuleCategories.VISUALS,
     aliases = listOf("BlockUpdateDetector", "FallingBlockESP")
 ) {
 

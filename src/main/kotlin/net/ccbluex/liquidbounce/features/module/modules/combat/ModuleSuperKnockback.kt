@@ -41,7 +41,7 @@ import java.util.function.Predicate
 
 @Suppress("MagicNumber")
 object ModuleSuperKnockback : ClientModule(
-    "W-Tap", ModuleCategories.COMBAT, aliases = listOf("WTap", "SuperKnockback")
+    "W-Tap", ModuleCategories.PVP, aliases = listOf("WTap", "SuperKnockback")
 ) {
 
     val hurtTime by int("HurtTime", 10, 0..10)

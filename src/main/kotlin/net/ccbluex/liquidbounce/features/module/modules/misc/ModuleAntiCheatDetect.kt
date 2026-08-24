@@ -30,7 +30,7 @@ import net.ccbluex.liquidbounce.utils.client.variable
  *
  * Attempts to detect the anti-cheat used by the server.
  */
-object ModuleAntiCheatDetect : ClientModule("AntiCheatDetect", ModuleCategories.MISC) {
+object ModuleAntiCheatDetect : ClientModule("AntiCheatDetect", ModuleCategories.DEBUG) {
 
     init {
         doNotIncludeAlways()

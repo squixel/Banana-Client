@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.utils.aiming.RotationsValueGroup
  *
  * Prevents the server from rotating your head.
  */
-object ModuleNoRotateSet : ClientModule("NoRotateSet", ModuleCategories.PLAYER) {
+object ModuleNoRotateSet : ClientModule("NoRotateSet", ModuleCategories.LEGIT) {
     val mode = choices(
         "Mode", SilentAccept, arrayOf(
             SilentAccept, ResetRotation

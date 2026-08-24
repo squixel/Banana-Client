@@ -41,7 +41,7 @@ import net.minecraft.world.item.Items
  *
  * Automatically puts on the best armor.
  */
-object ModuleAutoArmor : ClientModule("AutoArmor", ModuleCategories.COMBAT) {
+object ModuleAutoArmor : ClientModule("AutoArmor", ModuleCategories.PVP) {
 
     val inventoryConstraints = tree(PlayerInventoryConstraints())
 

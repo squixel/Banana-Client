@@ -32,7 +32,7 @@ import net.minecraft.world.entity.LivingEntity
  *
  * Allows you to see invisible objects and entities.
  */
-object ModuleTrueSight : ClientModule("TrueSight", ModuleCategories.RENDER) {
+object ModuleTrueSight : ClientModule("TrueSight", ModuleCategories.VISUALS) {
     private val sight by multiEnumChoice("Sight", Sight.entries)
 
     val barriers get() = Sight.BARRIERS in sight

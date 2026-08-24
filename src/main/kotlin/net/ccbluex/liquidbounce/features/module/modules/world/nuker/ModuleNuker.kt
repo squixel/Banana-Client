@@ -36,7 +36,7 @@ import net.minecraft.world.level.block.state.BlockState
  *
  * Destroys blocks around you.
  */
-object ModuleNuker : ClientModule("Nuker", ModuleCategories.WORLD, disableOnQuit = true) {
+object ModuleNuker : ClientModule("Nuker", ModuleCategories.BASE, disableOnQuit = true) {
 
     val mode =
         choices("Mode", LegitNukerMode, arrayOf(LegitNukerMode, InstantNukerMode))

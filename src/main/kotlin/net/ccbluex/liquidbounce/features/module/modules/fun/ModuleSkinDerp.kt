@@ -32,7 +32,7 @@ import kotlin.random.Random
  * Makes your skin blink (Requires multi-layer skin).
  */
 @Suppress("MagicNumber")
-object ModuleSkinDerp : ClientModule("SkinDerp", ModuleCategories.FUN) {
+object ModuleSkinDerp : ClientModule("SkinDerp", ModuleCategories.LEGIT) {
     private val sync by boolean("Sync", false)
     private val delay by int("Delay", 0, 0..20, "ticks")
     private val parts by multiEnumChoice("Parts", DerpParts.entries)

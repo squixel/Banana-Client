@@ -33,7 +33,7 @@ import org.joml.Vector2f
 /**
  * @author minecrrrr
  */
-object ModuleHats : ClientModule("Hats", ModuleCategories.RENDER) {
+object ModuleHats : ClientModule("Hats", ModuleCategories.LEGIT) {
 
     object HeightOffset : AnimatedValueGroup("HeightOffset") {
         override val curve = curve("Height") {

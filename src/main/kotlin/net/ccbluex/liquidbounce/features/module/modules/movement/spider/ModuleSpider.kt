@@ -24,7 +24,7 @@ import net.ccbluex.liquidbounce.features.module.modules.movement.spider.modes.Sp
 import net.ccbluex.liquidbounce.features.module.modules.movement.spider.modes.SpiderVanilla
 import net.ccbluex.liquidbounce.features.module.modules.movement.spider.modes.SpiderVulcan288
 
-object ModuleSpider : ClientModule("Spider", ModuleCategories.MOVEMENT, aliases = listOf("WallClimb")) {
+object ModuleSpider : ClientModule("Spider", ModuleCategories.PVP, aliases = listOf("WallClimb")) {
 
     internal val modes = choices("Mode", SpiderVanilla, arrayOf(
         SpiderVanilla,

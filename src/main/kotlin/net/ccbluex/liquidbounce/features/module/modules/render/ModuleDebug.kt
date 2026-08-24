@@ -59,7 +59,7 @@ import net.minecraft.world.phys.Vec3
  * Allows you to see server-sided rotations.
  */
 
-object ModuleDebug : ClientModule("Debug", ModuleCategories.RENDER) {
+object ModuleDebug : ClientModule("Debug", ModuleCategories.DEBUG) {
 
     private val parameters by boolean("Parameters", true).onChanged { _ ->
         debugParameters.clear()

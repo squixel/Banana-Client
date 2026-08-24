@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.features.module.modules.movement.longjump.modes.
 import net.ccbluex.liquidbounce.features.module.modules.movement.longjump.modes.nocheatplus.NoCheatPlusBow
 import net.ccbluex.liquidbounce.utils.entity.moving
 
-object ModuleLongJump : ClientModule("LongJump", ModuleCategories.MOVEMENT) {
+object ModuleLongJump : ClientModule("LongJump", ModuleCategories.PVP) {
 
     val mode = choices(
         "Mode", NoCheatPlusBoost, arrayOf(

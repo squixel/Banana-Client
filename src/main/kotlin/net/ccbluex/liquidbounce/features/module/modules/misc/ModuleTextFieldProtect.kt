@@ -29,7 +29,7 @@ import net.ccbluex.liquidbounce.utils.text.repeat
  *
  * Hides rendered text of text field widget when it matches certain patterns.
  */
-object ModuleTextFieldProtect : ClientModule("TextFieldProtect", ModuleCategories.MISC) {
+object ModuleTextFieldProtect : ClientModule("TextFieldProtect", ModuleCategories.LEGIT) {
 
     private val patterns by regexList("Patterns",
         objectLinkedSetOf(

@@ -88,7 +88,7 @@ import java.awt.Color
  * Allows you to see chests, dispensers, etc. through walls.
  */
 
-object ModuleStorageESP : ClientModule("StorageESP", ModuleCategories.RENDER, aliases = listOf("ChestESP")) {
+object ModuleStorageESP : ClientModule("StorageESP", ModuleCategories.VISUALS, aliases = listOf("ChestESP")) {
 
     private val modes = choices("Mode", GlowMode, arrayOf(BoxMode, GlowMode))
 

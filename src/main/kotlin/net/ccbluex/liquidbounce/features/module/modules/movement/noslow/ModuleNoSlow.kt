@@ -42,7 +42,7 @@ import net.minecraft.world.phys.Vec2
  *
  * Cancels slowness effects caused by blocks and using items.
  */
-object ModuleNoSlow : ClientModule("NoSlow", ModuleCategories.MOVEMENT) {
+object ModuleNoSlow : ClientModule("NoSlow", ModuleCategories.PVP) {
 
     init {
         tree(NoSlowBlock)
