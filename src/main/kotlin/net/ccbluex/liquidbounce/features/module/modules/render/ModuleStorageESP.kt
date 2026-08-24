@@ -138,6 +138,8 @@ object ModuleStorageESP : ClientModule("StorageESP", ModuleCategories.RENDER, al
         allTypes.forEach { tree(it) }
     }
 
+    private val allTracers by boolean("Tracers", false)
+
     private val requiresChestStealer by boolean("RequiresChestStealer", false)
     private val mergeAdjacent by boolean("MergeAdjacent", false).onChanged {
         markDirtyForModes()
@@ -357,7 +359,7 @@ object ModuleStorageESP : ClientModule("StorageESP", ModuleCategories.RENDER, al
 
     @Suppress("unused")
     private val renderHandler = handler<WorldRenderEvent> { event ->
-        val types = allTypes.filter { it.tracers && !it.color.isTransparent }
+        val types = allTypes.filter { (it.tracers || allTracers) && !it.color.isTransparent }
         if (types.isEmpty()) return@handler
 
         event.renderEnvironment {
@@ -376,7 +378,7 @@ object ModuleStorageESP : ClientModule("StorageESP", ModuleCategories.RENDER, al
 
             for (entity in mc.level?.entitiesForRendering() ?: return@handler) {
                 val category = entity.categorize() ?: continue
-                if (!category.shouldRender(entity) || !category.tracers) continue
+                if (!category.shouldRender(entity) || (!category.tracers && !allTracers)) continue
 
                 val pos = relativeToCamera(entity.interpolateCurrentPosition(event.partialTicks)).toVec3f()
                 val topPos = pos.add(0f, entity.bbHeight, 0f)
